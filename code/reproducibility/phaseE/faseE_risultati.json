@@ -1,0 +1,1813 @@
+{
+  "script": "faseE_analisi_per_centro.py",
+  "input": "centres_long.csv",
+  "unit_of_analysis": "centre",
+  "copied_functions_identical_to_phaseD": true,
+  "selftest": {
+    "equal_proportions_give_tau2_zero": true,
+    "quadrature_matches_direct_integration": true,
+    "heterogeneous_centres_give_tau2_positive": true,
+    "passed": true
+  },
+  "outcomes": {
+    "operative_mortality": {
+      "n_centres": 5,
+      "events": 1,
+      "patients": 227,
+      "centres": [
+        {
+          "centre": "Morgantown",
+          "x": 1,
+          "n": 144,
+          "p": 0.006944444444444444,
+          "lo": 0.001226918607059712,
+          "hi": 0.038284723575657084
+        },
+        {
+          "centre": "Barcelona",
+          "x": 0,
+          "n": 25,
+          "p": 0.0,
+          "lo": 1.3877787807814457e-17,
+          "hi": 0.13319225093904846
+        },
+        {
+          "centre": "Riyadh",
+          "x": 0,
+          "n": 15,
+          "p": 0.0,
+          "lo": 0.0,
+          "hi": 0.20388330103584862
+        },
+        {
+          "centre": "Chicago",
+          "x": 0,
+          "n": 33,
+          "p": 0.0,
+          "lo": 0.0,
+          "hi": 0.10426999754245206
+        },
+        {
+          "centre": "Rochester",
+          "x": 0,
+          "n": 10,
+          "p": 0.0,
+          "lo": 0.0,
+          "hi": 0.2775327998628892
+        }
+      ],
+      "crude_total": {
+        "x": 1,
+        "n": 227,
+        "p": 0.004405286343612335,
+        "lo": 0.00077806494092382,
+        "hi": 0.024527003093806773
+      },
+      "homogeneity_exact_p": 1.0,
+      "model": {
+        "k": 5,
+        "events": 1,
+        "n": 227,
+        "mu_logit": -5.420534999272286,
+        "tau2": 0.0,
+        "tau": 0.0,
+        "proportion_typical_centre": 0.0044052863436123335,
+        "ci_low": 1.1809850475916319e-05,
+        "ci_high": 0.019251739739561156,
+        "ci_method": "profile likelihood (95%)",
+        "proportion_marginal_mean": 0.004405286343612334,
+        "loglik": -1.4529308331657957,
+        "loglik_tau0": -1.4529308331657957,
+        "lrt_tau2": 0.0,
+        "p_lrt_tau2_halved": 1.0,
+        "quadrature_nodes": 40,
+        "ci_note": "lower limit practically zero: at very low intercepts the profile is governed by very large tau, where the 40-node non-adaptive quadrature is less accurate",
+        "prediction_interval_95": {
+          "lo": 1.0743563272380389e-05,
+          "hi": 0.6456844475367594,
+          "method": "expit(mu ± t(k-2) sqrt(tau2 + se2)); se from the profile interval"
+        }
+      },
+      "not_reported": [],
+      "not_verified_on_pdf": [
+        "Rochester"
+      ],
+      "morgantown_vs_others": {
+        "done": true,
+        "morgantown": {
+          "x": 1,
+          "n": 144,
+          "p": 0.006944444444444444,
+          "lo": 0.001226918607059712,
+          "hi": 0.038284723575657084
+        },
+        "others": {
+          "x": 0,
+          "n": 83,
+          "p": 0.0,
+          "lo": 3.469446951953614e-18,
+          "hi": 0.04423530964197385
+        },
+        "other_centres": [
+          "Barcelona",
+          "Riyadh",
+          "Chicago",
+          "Rochester"
+        ],
+        "fisher_exact_p": 1.0,
+        "risk_ratio_others_vs_morgantown": null,
+        "risk_ratio_note": "a cell is zero: proportions and Fisher test only"
+      },
+      "consortium_reference": {
+        "x": 2,
+        "n": 300,
+        "p": 0.006666666666666667,
+        "lo": 0.0018301483579117855,
+        "hi": 0.023977583250306973,
+        "note": "reference only; includes Morgantown, Barcelona and Riyadh patients"
+      },
+      "sensitivity": {
+        "leave_one_out": [
+          {
+            "removed": "Morgantown",
+            "n_centres": 4,
+            "events": 0,
+            "patients": 83,
+            "crude_total": {
+              "x": 0,
+              "n": 83,
+              "p": 0.0,
+              "lo": 3.469446951953614e-18,
+              "hi": 0.04423530964197385
+            },
+            "homogeneity_exact_p": null,
+            "model": null,
+            "all_zero": {
+              "events": 0,
+              "n": 83,
+              "upper_limit_97_5_one_sided": 0.0434711521664418,
+              "method": "Clopper-Pearson exact"
+            }
+          },
+          {
+            "removed": "Barcelona",
+            "n_centres": 4,
+            "events": 1,
+            "patients": 202,
+            "crude_total": {
+              "x": 1,
+              "n": 202,
+              "p": 0.0049504950495049506,
+              "lo": 0.0008744191123899563,
+              "hi": 0.027504017642581476
+            },
+            "homogeneity_exact_p": 1.0,
+            "model": {
+              "k": 4,
+              "events": 1,
+              "n": 202,
+              "mu_logit": -5.303304908059076,
+              "tau2": 0.0,
+              "tau": 0.0,
+              "proportion_typical_centre": 0.0049504950495049506,
+              "ci_low": 1.5323038572885018e-05,
+              "ci_high": 0.021964056499319404,
+              "ci_method": "profile likelihood (95%)",
+              "proportion_marginal_mean": 0.0049504950495049506,
+              "loglik": -1.3359750555931322,
+              "loglik_tau0": -1.3359750555931322,
+              "lrt_tau2": 0.0,
+              "p_lrt_tau2_halved": 1.0,
+              "quadrature_nodes": 40,
+              "ci_note": "lower limit practically zero: at very low intercepts the profile is governed by very large tau, where the 40-node non-adaptive quadrature is less accurate",
+              "prediction_interval_95": {
+                "lo": 1.6660265706069966e-06,
+                "hi": 0.9369355680970153,
+                "method": "expit(mu ± t(k-2) sqrt(tau2 + se2)); se from the profile interval"
+              }
+            },
+            "all_zero": null
+          },
+          {
+            "removed": "Riyadh",
+            "n_centres": 4,
+            "events": 1,
+            "patients": 212,
+            "crude_total": {
+              "x": 1,
+              "n": 212,
+              "p": 0.0047169811320754715,
+              "lo": 0.0008331488458669795,
+              "hi": 0.026230506360183113
+            },
+            "homogeneity_exact_p": 0.9999999999999611,
+            "model": {
+              "k": 4,
+              "events": 1,
+              "n": 212,
+              "mu_logit": -5.351858133476067,
+              "tau2": 0.0,
+              "tau": 0.0,
+              "proportion_typical_centre": 0.004716981132075471,
+              "ci_low": 1.1782050765348893e-05,
+              "ci_high": 0.020677795636233988,
+              "ci_method": "profile likelihood (95%)",
+              "proportion_marginal_mean": 0.004716981132075471,
+              "loglik": -1.384410767440606,
+              "loglik_tau0": -1.384410767440606,
+              "lrt_tau2": 0.0,
+              "p_lrt_tau2_halved": 1.0,
+              "quadrature_nodes": 40,
+              "ci_note": "lower limit practically zero: at very low intercepts the profile is governed by very large tau, where the 40-node non-adaptive quadrature is less accurate",
+              "prediction_interval_95": {
+                "lo": 1.2726855838169387e-06,
+                "hi": 0.9463770400085968,
+                "method": "expit(mu ± t(k-2) sqrt(tau2 + se2)); se from the profile interval"
+              }
+            },
+            "all_zero": null
+          },
+          {
+            "removed": "Chicago",
+            "n_centres": 4,
+            "events": 1,
+            "patients": 194,
+            "crude_total": {
+              "x": 1,
+              "n": 194,
+              "p": 0.005154639175257732,
+              "lo": 0.0009105006415127785,
+              "hi": 0.028615458454797276
+            },
+            "homogeneity_exact_p": 1.0,
+            "model": {
+              "k": 4,
+              "events": 1,
+              "n": 194,
+              "mu_logit": -5.262690188904886,
+              "tau2": 0.0,
+              "tau": 0.0,
+              "proportion_typical_centre": 0.005154639175257732,
+              "ci_low": 1.92077101447838e-05,
+              "ci_high": 0.023107724060617205,
+              "ci_method": "profile likelihood (95%)",
+              "proportion_marginal_mean": 0.005154639175257733,
+              "loglik": -1.2954631000667423,
+              "loglik_tau0": -1.2954631000667423,
+              "lrt_tau2": 0.0,
+              "p_lrt_tau2_halved": 1.0,
+              "quadrature_nodes": 40,
+              "ci_note": "lower limit practically zero: at very low intercepts the profile is governed by very large tau, where the 40-node non-adaptive quadrature is less accurate",
+              "prediction_interval_95": {
+                "lo": 2.100290534187746e-06,
+                "hi": 0.927442563800817,
+                "method": "expit(mu ± t(k-2) sqrt(tau2 + se2)); se from the profile interval"
+              }
+            },
+            "all_zero": null
+          },
+          {
+            "removed": "Rochester",
+            "n_centres": 4,
+            "events": 1,
+            "patients": 217,
+            "crude_total": {
+              "x": 1,
+              "n": 217,
+              "p": 0.004608294930875576,
+              "lo": 0.0008139409183967536,
+              "hi": 0.025636974828527965
+            },
+            "homogeneity_exact_p": 1.0,
+            "model": {
+              "k": 4,
+              "events": 1,
+              "n": 217,
+              "mu_logit": -5.375278407684165,
+              "tau2": 0.0,
+              "tau": 0.0,
+              "proportion_typical_centre": 0.004608294930875575,
+              "ci_low": 1.0592305936847417e-05,
+              "ci_high": 0.020139740532889434,
+              "ci_method": "profile likelihood (95%)",
+              "proportion_marginal_mean": 0.004608294930875575,
+              "loglik": -1.4077763589240784,
+              "loglik_tau0": -1.4077763589240784,
+              "lrt_tau2": 0.0,
+              "p_lrt_tau2_halved": 1.0,
+              "quadrature_nodes": 40,
+              "ci_note": "lower limit practically zero: at very low intercepts the profile is governed by very large tau, where the 40-node non-adaptive quadrature is less accurate",
+              "prediction_interval_95": {
+                "lo": 1.1392928655654314e-06,
+                "hi": 0.9495279297792972,
+                "method": "expit(mu ± t(k-2) sqrt(tau2 + se2)); se from the profile interval"
+              }
+            },
+            "all_zero": null
+          }
+        ],
+        "only_centres_verified_on_pdf": {
+          "n_centres": 4,
+          "events": 1,
+          "patients": 217,
+          "crude_total": {
+            "x": 1,
+            "n": 217,
+            "p": 0.004608294930875576,
+            "lo": 0.0008139409183967536,
+            "hi": 0.025636974828527965
+          },
+          "homogeneity_exact_p": 1.0,
+          "model": {
+            "k": 4,
+            "events": 1,
+            "n": 217,
+            "mu_logit": -5.375278407684165,
+            "tau2": 0.0,
+            "tau": 0.0,
+            "proportion_typical_centre": 0.004608294930875575,
+            "ci_low": 1.0592305936847417e-05,
+            "ci_high": 0.020139740532889434,
+            "ci_method": "profile likelihood (95%)",
+            "proportion_marginal_mean": 0.004608294930875575,
+            "loglik": -1.4077763589240784,
+            "loglik_tau0": -1.4077763589240784,
+            "lrt_tau2": 0.0,
+            "p_lrt_tau2_halved": 1.0,
+            "quadrature_nodes": 40,
+            "ci_note": "lower limit practically zero: at very low intercepts the profile is governed by very large tau, where the 40-node non-adaptive quadrature is less accurate",
+            "prediction_interval_95": {
+              "lo": 1.1392928655654314e-06,
+              "hi": 0.9495279297792972,
+              "method": "expit(mu ± t(k-2) sqrt(tau2 + se2)); se from the profile interval"
+            }
+          },
+          "all_zero": null
+        },
+        "with_small_centres": {
+          "added": [
+            "Paris",
+            "London Ontario",
+            "Chongqing",
+            "Tottori",
+            "Taipei",
+            "Cleveland",
+            "Philadelphia",
+            "Suita",
+            "Milwaukee"
+          ],
+          "n_centres": 14,
+          "events": 1,
+          "patients": 258,
+          "small_centres": [
+            {
+              "centre": "Paris",
+              "x": 0,
+              "n": 5,
+              "p": 0.0,
+              "lo": 0.0,
+              "hi": 0.43448246478317476
+            },
+            {
+              "centre": "London Ontario",
+              "x": 0,
+              "n": 2,
+              "p": 0.0,
+              "lo": 0.0,
+              "hi": 0.6576197724933469
+            },
+            {
+              "centre": "Chongqing",
+              "x": 0,
+              "n": 4,
+              "p": 0.0,
+              "lo": 0.0,
+              "hi": 0.4898908364545973
+            },
+            {
+              "centre": "Tottori",
+              "x": 0,
+              "n": 2,
+              "p": 0.0,
+              "lo": 0.0,
+              "hi": 0.6576197724933469
+            },
+            {
+              "centre": "Taipei",
+              "x": 0,
+              "n": 8,
+              "p": 0.0,
+              "lo": 0.0,
+              "hi": 0.32440756488388023
+            },
+            {
+              "centre": "Cleveland",
+              "x": 0,
+              "n": 7,
+              "p": 0.0,
+              "lo": 5.551115123125783e-17,
+              "hi": 0.35433043506668743
+            },
+            {
+              "centre": "Philadelphia",
+              "x": 0,
+              "n": 1,
+              "p": 0.0,
+              "lo": 0.0,
+              "hi": 0.7934506856227626
+            },
+            {
+              "centre": "Suita",
+              "x": 0,
+              "n": 1,
+              "p": 0.0,
+              "lo": 0.0,
+              "hi": 0.7934506856227626
+            },
+            {
+              "centre": "Milwaukee",
+              "x": 0,
+              "n": 1,
+              "p": 0.0,
+              "lo": 0.0,
+              "hi": 0.7934506856227626
+            }
+          ],
+          "crude_total": {
+            "x": 1,
+            "n": 258,
+            "p": 0.003875968992248062,
+            "lo": 0.0006845316783493666,
+            "hi": 0.021624612362489047
+          },
+          "homogeneity_exact_p": 0.9999999999997827,
+          "model": {
+            "k": 14,
+            "events": 1,
+            "n": 258,
+            "mu_logit": -5.54907608489522,
+            "tau2": 0.0,
+            "tau": 0.0,
+            "proportion_typical_centre": 0.003875968992248061,
+            "ci_low": 1.3109260467929847e-05,
+            "ci_high": 0.01695380422182753,
+            "ci_method": "profile likelihood (95%)",
+            "proportion_marginal_mean": 0.003875968992248061,
+            "loglik": -1.5812057921298037,
+            "loglik_tau0": -1.5812057921298037,
+            "lrt_tau2": 0.0,
+            "p_lrt_tau2_halved": 1.0,
+            "quadrature_nodes": 40,
+            "ci_note": "lower limit practically zero: at very low intercepts the profile is governed by very large tau, where the 40-node non-adaptive quadrature is less accurate",
+            "prediction_interval_95": {
+              "lo": 7.183592868042427e-05,
+              "hi": 0.1740634307344849,
+              "method": "expit(mu ± t(k-2) sqrt(tau2 + se2)); se from the profile interval"
+            }
+          },
+          "all_zero": null
+        }
+      }
+    },
+    "stroke": {
+      "n_centres": 5,
+      "events": 2,
+      "patients": 227,
+      "centres": [
+        {
+          "centre": "Morgantown",
+          "x": 1,
+          "n": 144,
+          "p": 0.006944444444444444,
+          "lo": 0.001226918607059712,
+          "hi": 0.038284723575657084
+        },
+        {
+          "centre": "Barcelona",
+          "x": 1,
+          "n": 25,
+          "p": 0.04,
+          "lo": 0.007096233501987265,
+          "hi": 0.19544063736193734
+        },
+        {
+          "centre": "Riyadh",
+          "x": 0,
+          "n": 15,
+          "p": 0.0,
+          "lo": 0.0,
+          "hi": 0.20388330103584862
+        },
+        {
+          "centre": "Chicago",
+          "x": 0,
+          "n": 33,
+          "p": 0.0,
+          "lo": 0.0,
+          "hi": 0.10426999754245206
+        },
+        {
+          "centre": "Rochester",
+          "x": 0,
+          "n": 10,
+          "p": 0.0,
+          "lo": 0.0,
+          "hi": 0.2775327998628892
+        }
+      ],
+      "crude_total": {
+        "x": 2,
+        "n": 227,
+        "p": 0.00881057268722467,
+        "lo": 0.0024195114654739242,
+        "hi": 0.03154951152005907
+      },
+      "homogeneity_exact_p": 0.41335620443643006,
+      "model": {
+        "k": 5,
+        "events": 2,
+        "n": 227,
+        "mu_logit": -4.722953221644475,
+        "tau2": 0.0,
+        "tau": 0.0,
+        "proportion_typical_centre": 0.00881057268722467,
+        "ci_low": 0.0006638340792864252,
+        "ci_high": 0.029022115462239245,
+        "ci_method": "profile likelihood (95%)",
+        "proportion_marginal_mean": 0.008810572687224672,
+        "loglik": -3.2660799867197845,
+        "loglik_tau0": -3.2660799867197845,
+        "lrt_tau2": 0.0,
+        "p_lrt_tau2_halved": 1.0,
+        "quadrature_nodes": 40,
+        "prediction_interval_95": {
+          "lo": 0.0004041309887707578,
+          "hi": 0.1634828195584008,
+          "method": "expit(mu ± t(k-2) sqrt(tau2 + se2)); se from the profile interval"
+        }
+      },
+      "not_reported": [],
+      "not_verified_on_pdf": [
+        "Rochester"
+      ],
+      "morgantown_vs_others": {
+        "done": true,
+        "morgantown": {
+          "x": 1,
+          "n": 144,
+          "p": 0.006944444444444444,
+          "lo": 0.001226918607059712,
+          "hi": 0.038284723575657084
+        },
+        "others": {
+          "x": 1,
+          "n": 83,
+          "p": 0.012048192771084338,
+          "lo": 0.0021299774281082692,
+          "hi": 0.06513580668032404
+        },
+        "other_centres": [
+          "Barcelona",
+          "Riyadh",
+          "Chicago",
+          "Rochester"
+        ],
+        "fisher_exact_p": 1.0,
+        "risk_ratio_others_vs_morgantown": {
+          "rr": 1.7349397590361446,
+          "lo": 0.10995399045163827,
+          "hi": 27.37523172302063
+        }
+      },
+      "consortium_reference": {
+        "x": 3,
+        "n": 300,
+        "p": 0.01,
+        "lo": 0.003406618437715286,
+        "hi": 0.02898349336233983,
+        "note": "reference only; includes Morgantown, Barcelona and Riyadh patients"
+      },
+      "sensitivity": {
+        "leave_one_out": [
+          {
+            "removed": "Morgantown",
+            "n_centres": 4,
+            "events": 1,
+            "patients": 83,
+            "crude_total": {
+              "x": 1,
+              "n": 83,
+              "p": 0.012048192771084338,
+              "lo": 0.0021299774281082692,
+              "hi": 0.06513580668032404
+            },
+            "homogeneity_exact_p": 0.6024096385541826,
+            "model": {
+              "k": 4,
+              "events": 1,
+              "n": 83,
+              "mu_logit": -4.406719247264253,
+              "tau2": 0.0,
+              "tau": 0.0,
+              "proportion_typical_centre": 0.012048192771084335,
+              "ci_low": 7.97157955606038e-08,
+              "ci_high": 0.05197244054796173,
+              "ci_method": "profile likelihood (95%)",
+              "proportion_marginal_mean": 0.012048192771084335,
+              "loglik": -2.1939163465806732,
+              "loglik_tau0": -2.1939163465806732,
+              "lrt_tau2": 0.0,
+              "p_lrt_tau2_halved": 1.0,
+              "quadrature_nodes": 40,
+              "ci_note": "lower limit practically zero: at very low intercepts the profile is governed by very large tau, where the 40-node non-adaptive quadrature is less accurate",
+              "prediction_interval_95": {
+                "lo": 4.7735255417413944e-09,
+                "hi": 0.9999679038443005,
+                "method": "expit(mu ± t(k-2) sqrt(tau2 + se2)); se from the profile interval"
+              }
+            },
+            "all_zero": null
+          },
+          {
+            "removed": "Barcelona",
+            "n_centres": 4,
+            "events": 1,
+            "patients": 202,
+            "crude_total": {
+              "x": 1,
+              "n": 202,
+              "p": 0.0049504950495049506,
+              "lo": 0.0008744191123899563,
+              "hi": 0.027504017642581476
+            },
+            "homogeneity_exact_p": 1.0,
+            "model": {
+              "k": 4,
+              "events": 1,
+              "n": 202,
+              "mu_logit": -5.303304908059076,
+              "tau2": 0.0,
+              "tau": 0.0,
+              "proportion_typical_centre": 0.0049504950495049506,
+              "ci_low": 1.5323038572885018e-05,
+              "ci_high": 0.021964056499319404,
+              "ci_method": "profile likelihood (95%)",
+              "proportion_marginal_mean": 0.0049504950495049506,
+              "loglik": -1.3359750555931322,
+              "loglik_tau0": -1.3359750555931322,
+              "lrt_tau2": 0.0,
+              "p_lrt_tau2_halved": 1.0,
+              "quadrature_nodes": 40,
+              "ci_note": "lower limit practically zero: at very low intercepts the profile is governed by very large tau, where the 40-node non-adaptive quadrature is less accurate",
+              "prediction_interval_95": {
+                "lo": 1.6660265706069966e-06,
+                "hi": 0.9369355680970153,
+                "method": "expit(mu ± t(k-2) sqrt(tau2 + se2)); se from the profile interval"
+              }
+            },
+            "all_zero": null
+          },
+          {
+            "removed": "Riyadh",
+            "n_centres": 4,
+            "events": 2,
+            "patients": 212,
+            "crude_total": {
+              "x": 2,
+              "n": 212,
+              "p": 0.009433962264150943,
+              "lo": 0.002590956728756897,
+              "hi": 0.03373875890390224
+            },
+            "homogeneity_exact_p": 0.3271930608959704,
+            "model": {
+              "k": 4,
+              "events": 2,
+              "n": 212,
+              "mu_logit": -4.653960350157523,
+              "tau2": 0.0,
+              "tau": 0.0,
+              "proportion_typical_centre": 0.009433962264150947,
+              "ci_low": 0.000739031737223928,
+              "ci_high": 0.034056927863494686,
+              "ci_method": "profile likelihood (95%)",
+              "proportion_marginal_mean": 0.009433962264150947,
+              "loglik": -3.1287252942341244,
+              "loglik_tau0": -3.1287252942341244,
+              "lrt_tau2": 0.0,
+              "p_lrt_tau2_halved": 1.0,
+              "quadrature_nodes": 40,
+              "prediction_interval_95": {
+                "lo": 0.000136969055286101,
+                "hi": 0.39836023809846705,
+                "method": "expit(mu ± t(k-2) sqrt(tau2 + se2)); se from the profile interval"
+              }
+            },
+            "all_zero": null
+          },
+          {
+            "removed": "Chicago",
+            "n_centres": 4,
+            "events": 2,
+            "patients": 194,
+            "crude_total": {
+              "x": 2,
+              "n": 194,
+              "p": 0.010309278350515464,
+              "lo": 0.002831743806059401,
+              "hi": 0.036803319882997426
+            },
+            "homogeneity_exact_p": 0.4500293787724865,
+            "model": {
+              "k": 4,
+              "events": 2,
+              "n": 194,
+              "mu_logit": -4.564348191467836,
+              "tau2": 0.0,
+              "tau": 0.0,
+              "proportion_typical_centre": 0.010309278350515465,
+              "ci_low": 0.000891804908267327,
+              "ci_high": 0.039168017670541906,
+              "ci_method": "profile likelihood (95%)",
+              "proportion_marginal_mean": 0.010309278350515465,
+              "loglik": -2.9503879433875073,
+              "loglik_tau0": -2.9503879433875073,
+              "lrt_tau2": 0.0,
+              "p_lrt_tau2_halved": 1.0,
+              "quadrature_nodes": 40,
+              "prediction_interval_95": {
+                "lo": 0.00015703447137686345,
+                "hi": 0.40858736417221053,
+                "method": "expit(mu ± t(k-2) sqrt(tau2 + se2)); se from the profile interval"
+              }
+            },
+            "all_zero": null
+          },
+          {
+            "removed": "Rochester",
+            "n_centres": 4,
+            "events": 2,
+            "patients": 217,
+            "crude_total": {
+              "x": 2,
+              "n": 217,
+              "p": 0.009216589861751152,
+              "lo": 0.0025311709254139184,
+              "hi": 0.0329760153727022
+            },
+            "homogeneity_exact_p": 0.3579109062980461,
+            "model": {
+              "k": 4,
+              "events": 2,
+              "n": 217,
+              "mu_logit": -4.677490847567718,
+              "tau2": 0.0,
+              "tau": 0.0,
+              "proportion_typical_centre": 0.009216589861751149,
+              "ci_low": 0.0007068293535371803,
+              "ci_high": 0.03236818341827137,
+              "ci_method": "profile likelihood (95%)",
+              "proportion_marginal_mean": 0.00921658986175115,
+              "loglik": -3.175566185268127,
+              "loglik_tau0": -3.175566185268127,
+              "lrt_tau2": 0.0,
+              "p_lrt_tau2_halved": 1.0,
+              "quadrature_nodes": 40,
+              "prediction_interval_95": {
+                "lo": 0.00013496696949730433,
+                "hi": 0.390636813822184,
+                "method": "expit(mu ± t(k-2) sqrt(tau2 + se2)); se from the profile interval"
+              }
+            },
+            "all_zero": null
+          }
+        ],
+        "only_centres_verified_on_pdf": {
+          "n_centres": 4,
+          "events": 2,
+          "patients": 217,
+          "crude_total": {
+            "x": 2,
+            "n": 217,
+            "p": 0.009216589861751152,
+            "lo": 0.0025311709254139184,
+            "hi": 0.0329760153727022
+          },
+          "homogeneity_exact_p": 0.3579109062980461,
+          "model": {
+            "k": 4,
+            "events": 2,
+            "n": 217,
+            "mu_logit": -4.677490847567718,
+            "tau2": 0.0,
+            "tau": 0.0,
+            "proportion_typical_centre": 0.009216589861751149,
+            "ci_low": 0.0007068293535371803,
+            "ci_high": 0.03236818341827137,
+            "ci_method": "profile likelihood (95%)",
+            "proportion_marginal_mean": 0.00921658986175115,
+            "loglik": -3.175566185268127,
+            "loglik_tau0": -3.175566185268127,
+            "lrt_tau2": 0.0,
+            "p_lrt_tau2_halved": 1.0,
+            "quadrature_nodes": 40,
+            "prediction_interval_95": {
+              "lo": 0.00013496696949730433,
+              "hi": 0.390636813822184,
+              "method": "expit(mu ± t(k-2) sqrt(tau2 + se2)); se from the profile interval"
+            }
+          },
+          "all_zero": null
+        },
+        "with_small_centres": {
+          "added": [
+            "Paris"
+          ],
+          "n_centres": 6,
+          "events": 2,
+          "patients": 232,
+          "small_centres": [
+            {
+              "centre": "Paris",
+              "x": 0,
+              "n": 5,
+              "p": 0.0,
+              "lo": 0.0,
+              "hi": 0.43448246478317476
+            }
+          ],
+          "crude_total": {
+            "x": 2,
+            "n": 232,
+            "p": 0.008620689655172414,
+            "lo": 0.0023672963054105767,
+            "hi": 0.030881560192953607
+          },
+          "homogeneity_exact_p": 0.43842364532015154,
+          "model": {
+            "k": 6,
+            "events": 2,
+            "n": 232,
+            "mu_logit": -4.74493212836325,
+            "tau2": 0.0,
+            "tau": 0.0,
+            "proportion_typical_centre": 0.008620689655172412,
+            "ci_low": 0.0006471266801208575,
+            "ci_high": 0.027792168893368947,
+            "ci_method": "profile likelihood (95%)",
+            "proportion_marginal_mean": 0.008620689655172412,
+            "loglik": -3.30984568868488,
+            "loglik_tau0": -3.30984568868488,
+            "lrt_tau2": 0.0,
+            "p_lrt_tau2_halved": 1.0,
+            "quadrature_nodes": 40,
+            "prediction_interval_95": {
+              "lo": 0.0005942690290366252,
+              "hi": 0.1128173968961109,
+              "method": "expit(mu ± t(k-2) sqrt(tau2 + se2)); se from the profile interval"
+            }
+          },
+          "all_zero": null
+        }
+      }
+    },
+    "new_permanent_pacemaker": {
+      "n_centres": 4,
+      "events": 3,
+      "patients": 194,
+      "centres": [
+        {
+          "centre": "Morgantown",
+          "x": 3,
+          "n": 144,
+          "p": 0.020833333333333332,
+          "lo": 0.007110119392572913,
+          "hi": 0.05945753286950396
+        },
+        {
+          "centre": "Barcelona",
+          "x": 0,
+          "n": 25,
+          "p": 0.0,
+          "lo": 1.3877787807814457e-17,
+          "hi": 0.13319225093904846
+        },
+        {
+          "centre": "Riyadh",
+          "x": 0,
+          "n": 15,
+          "p": 0.0,
+          "lo": 0.0,
+          "hi": 0.20388330103584862
+        },
+        {
+          "centre": "Rochester",
+          "x": 0,
+          "n": 10,
+          "p": 0.0,
+          "lo": 0.0,
+          "hi": 0.2775327998628892
+        }
+      ],
+      "crude_total": {
+        "x": 3,
+        "n": 194,
+        "p": 0.015463917525773196,
+        "lo": 0.005272823185712136,
+        "hi": 0.044471345096091464
+      },
+      "homogeneity_exact_p": 1.0,
+      "model": {
+        "k": 4,
+        "events": 3,
+        "n": 194,
+        "mu_logit": -4.15366113937852,
+        "tau2": 0.0,
+        "tau": 0.0,
+        "proportion_typical_centre": 0.015463917525773198,
+        "ci_low": 2.394577528748152e-05,
+        "ci_high": 0.03992387043153089,
+        "ci_method": "profile likelihood (95%)",
+        "proportion_marginal_mean": 0.015463917525773196,
+        "loglik": -2.387695717165981,
+        "loglik_tau0": -2.387695717165981,
+        "lrt_tau2": 0.0,
+        "p_lrt_tau2_halved": 1.0,
+        "quadrature_nodes": 40,
+        "ci_note": "lower limit practically zero: at very low intercepts the profile is governed by very large tau, where the 40-node non-adaptive quadrature is less accurate",
+        "prediction_interval_95": {
+          "lo": 4.366055778528957e-06,
+          "hi": 0.9826101180925856,
+          "method": "expit(mu ± t(k-2) sqrt(tau2 + se2)); se from the profile interval"
+        }
+      },
+      "not_reported": [
+        "Chicago"
+      ],
+      "not_verified_on_pdf": [
+        "Rochester"
+      ],
+      "morgantown_vs_others": {
+        "done": true,
+        "morgantown": {
+          "x": 3,
+          "n": 144,
+          "p": 0.020833333333333332,
+          "lo": 0.007110119392572913,
+          "hi": 0.05945753286950396
+        },
+        "others": {
+          "x": 0,
+          "n": 50,
+          "p": 0.0,
+          "lo": 6.938893903907228e-18,
+          "hi": 0.07134759913335872
+        },
+        "other_centres": [
+          "Barcelona",
+          "Riyadh",
+          "Rochester"
+        ],
+        "fisher_exact_p": 0.5703354521660168,
+        "risk_ratio_others_vs_morgantown": null,
+        "risk_ratio_note": "a cell is zero: proportions and Fisher test only"
+      },
+      "consortium_reference": {
+        "x": 7,
+        "n": 300,
+        "p": 0.023333333333333334,
+        "lo": 0.011347660299125234,
+        "hi": 0.04737197226827532,
+        "note": "reference only; includes Morgantown, Barcelona and Riyadh patients"
+      },
+      "sensitivity": {
+        "leave_one_out": [
+          {
+            "removed": "Morgantown",
+            "n_centres": 3,
+            "events": 0,
+            "patients": 50,
+            "crude_total": {
+              "x": 0,
+              "n": 50,
+              "p": 0.0,
+              "lo": 6.938893903907228e-18,
+              "hi": 0.07134759913335872
+            },
+            "homogeneity_exact_p": null,
+            "model": null,
+            "all_zero": {
+              "events": 0,
+              "n": 50,
+              "upper_limit_97_5_one_sided": 0.07112173646419764,
+              "method": "Clopper-Pearson exact"
+            }
+          },
+          {
+            "removed": "Barcelona",
+            "n_centres": 3,
+            "events": 3,
+            "patients": 169,
+            "crude_total": {
+              "x": 3,
+              "n": 169,
+              "p": 0.01775147928994083,
+              "lo": 0.006055167189316268,
+              "hi": 0.05088405843307138
+            },
+            "homogeneity_exact_p": 1.0,
+            "model": {
+              "k": 3,
+              "events": 3,
+              "n": 169,
+              "mu_logit": -4.013375499688434,
+              "tau2": 0.0,
+              "tau": 0.0,
+              "proportion_typical_centre": 0.017751479289940825,
+              "ci_low": 0.00016512449589250032,
+              "ci_high": 0.050038155173103574,
+              "ci_method": "profile likelihood (95%)",
+              "proportion_marginal_mean": 0.01775147928994083,
+              "loglik": -1.9703475705998688,
+              "loglik_tau0": -1.9703475705998688,
+              "lrt_tau2": 0.0,
+              "p_lrt_tau2_halved": 1.0,
+              "quadrature_nodes": 40,
+              "prediction_interval_95": null
+            },
+            "all_zero": null
+          },
+          {
+            "removed": "Riyadh",
+            "n_centres": 3,
+            "events": 3,
+            "patients": 179,
+            "crude_total": {
+              "x": 3,
+              "n": 179,
+              "p": 0.01675977653631285,
+              "lo": 0.005715931246561997,
+              "hi": 0.048109163369125144
+            },
+            "homogeneity_exact_p": 0.9999999999997932,
+            "model": {
+              "k": 3,
+              "events": 3,
+              "n": 179,
+              "mu_logit": -4.071871706370042,
+              "tau2": 0.0,
+              "tau": 0.0,
+              "proportion_typical_centre": 0.016759776536312845,
+              "ci_low": 2.5624932534989225e-05,
+              "ci_high": 0.04577728481632283,
+              "ci_method": "profile likelihood (95%)",
+              "proportion_marginal_mean": 0.016759776536312845,
+              "loglik": -2.1443137345670613,
+              "loglik_tau0": -2.1443137345670613,
+              "lrt_tau2": 0.0,
+              "p_lrt_tau2_halved": 1.0,
+              "quadrature_nodes": 40,
+              "ci_note": "lower limit practically zero: at very low intercepts the profile is governed by very large tau, where the 40-node non-adaptive quadrature is less accurate",
+              "prediction_interval_95": null
+            },
+            "all_zero": null
+          },
+          {
+            "removed": "Rochester",
+            "n_centres": 3,
+            "events": 3,
+            "patients": 184,
+            "crude_total": {
+              "x": 3,
+              "n": 184,
+              "p": 0.016304347826086956,
+              "lo": 0.005560179056259568,
+              "hi": 0.04683218886124252
+            },
+            "homogeneity_exact_p": 1.0,
+            "model": {
+              "k": 3,
+              "events": 3,
+              "n": 184,
+              "mu_logit": -4.099884742597716,
+              "tau2": 0.0,
+              "tau": 0.0,
+              "proportion_typical_centre": 0.016304347826086956,
+              "ci_low": 2.3692047679224487e-05,
+              "ci_high": 0.04357150440609514,
+              "ci_method": "profile likelihood (95%)",
+              "proportion_marginal_mean": 0.01630434782608696,
+              "loglik": -2.2276543567255227,
+              "loglik_tau0": -2.2276543567255227,
+              "lrt_tau2": 0.0,
+              "p_lrt_tau2_halved": 1.0,
+              "quadrature_nodes": 40,
+              "ci_note": "lower limit practically zero: at very low intercepts the profile is governed by very large tau, where the 40-node non-adaptive quadrature is less accurate",
+              "prediction_interval_95": null
+            },
+            "all_zero": null
+          }
+        ],
+        "only_centres_verified_on_pdf": {
+          "n_centres": 3,
+          "events": 3,
+          "patients": 184,
+          "crude_total": {
+            "x": 3,
+            "n": 184,
+            "p": 0.016304347826086956,
+            "lo": 0.005560179056259568,
+            "hi": 0.04683218886124252
+          },
+          "homogeneity_exact_p": 1.0,
+          "model": {
+            "k": 3,
+            "events": 3,
+            "n": 184,
+            "mu_logit": -4.099884742597716,
+            "tau2": 0.0,
+            "tau": 0.0,
+            "proportion_typical_centre": 0.016304347826086956,
+            "ci_low": 2.3692047679224487e-05,
+            "ci_high": 0.04357150440609514,
+            "ci_method": "profile likelihood (95%)",
+            "proportion_marginal_mean": 0.01630434782608696,
+            "loglik": -2.2276543567255227,
+            "loglik_tau0": -2.2276543567255227,
+            "lrt_tau2": 0.0,
+            "p_lrt_tau2_halved": 1.0,
+            "quadrature_nodes": 40,
+            "ci_note": "lower limit practically zero: at very low intercepts the profile is governed by very large tau, where the 40-node non-adaptive quadrature is less accurate",
+            "prediction_interval_95": null
+          },
+          "all_zero": null
+        },
+        "with_small_centres": {
+          "added": [
+            "Cleveland",
+            "Milwaukee"
+          ],
+          "n_centres": 6,
+          "events": 5,
+          "patients": 202,
+          "small_centres": [
+            {
+              "centre": "Cleveland",
+              "x": 1,
+              "n": 7,
+              "p": 0.14285714285714285,
+              "lo": 0.02567962434474355,
+              "hi": 0.5131278292743189
+            },
+            {
+              "centre": "Milwaukee",
+              "x": 1,
+              "n": 1,
+              "p": 1.0,
+              "lo": 0.20654931437723745,
+              "hi": 1.0
+            }
+          ],
+          "crude_total": {
+            "x": 5,
+            "n": 202,
+            "p": 0.024752475247524754,
+            "lo": 0.010618076934635491,
+            "hi": 0.05662522235013708
+          },
+          "homogeneity_exact_p": 0.023937119580109092,
+          "model": {
+            "k": 6,
+            "events": 5,
+            "n": 202,
+            "mu_logit": -3.673765816303888,
+            "tau2": 0.0,
+            "tau": 0.0,
+            "proportion_typical_centre": 0.024752475247524757,
+            "ci_low": 1.66230179963067e-05,
+            "ci_high": 0.35892347154384385,
+            "ci_method": "profile likelihood (95%)",
+            "proportion_marginal_mean": 0.02475247524752476,
+            "loglik": -8.38911508422477,
+            "loglik_tau0": -8.38911508422477,
+            "lrt_tau2": 0.0,
+            "p_lrt_tau2_halved": 1.0,
+            "quadrature_nodes": 40,
+            "ci_note": "lower limit practically zero: at very low intercepts the profile is governed by very large tau, where the 40-node non-adaptive quadrature is less accurate",
+            "prediction_interval_95": {
+              "lo": 1.5768970857707537e-05,
+              "hi": 0.9761054218429369,
+              "method": "expit(mu ± t(k-2) sqrt(tau2 + se2)); se from the profile interval"
+            }
+          },
+          "all_zero": null
+        }
+      }
+    },
+    "reexploration_for_bleeding": {
+      "n_centres": 3,
+      "events": 17,
+      "patients": 184,
+      "centres": [
+        {
+          "centre": "Morgantown",
+          "x": 8,
+          "n": 144,
+          "p": 0.05555555555555555,
+          "lo": 0.028416607888748453,
+          "hi": 0.10579106957172865
+        },
+        {
+          "centre": "Barcelona",
+          "x": 3,
+          "n": 25,
+          "p": 0.12,
+          "lo": 0.04166817150440358,
+          "hi": 0.2995579392092732
+        },
+        {
+          "centre": "Riyadh",
+          "x": 6,
+          "n": 15,
+          "p": 0.4,
+          "lo": 0.1982449614134158,
+          "hi": 0.6425316987937539
+        }
+      ],
+      "crude_total": {
+        "x": 17,
+        "n": 184,
+        "p": 0.09239130434782608,
+        "lo": 0.05848533193932188,
+        "hi": 0.1429689106877866
+      },
+      "homogeneity_exact_p": 0.0004489443672682923,
+      "model": {
+        "k": 3,
+        "events": 17,
+        "n": 184,
+        "mu_logit": -1.8577128546820179,
+        "tau2": 0.8421183992151854,
+        "tau": 0.9176700927976161,
+        "proportion_typical_centre": 0.13496986015415482,
+        "ci_low": 0.02467456526801133,
+        "ci_high": 0.5343595130825073,
+        "ci_method": "profile likelihood (95%)",
+        "proportion_marginal_mean": 0.16732106425651902,
+        "loglik": -8.66140990972075,
+        "loglik_tau0": -11.46373584203758,
+        "lrt_tau2": 5.604651864633663,
+        "p_lrt_tau2_halved": 0.00895642689451397,
+        "quadrature_nodes": 40,
+        "prediction_interval_95": null
+      },
+      "not_reported": [
+        "Chicago",
+        "Rochester"
+      ],
+      "not_verified_on_pdf": [],
+      "morgantown_vs_others": {
+        "done": true,
+        "morgantown": {
+          "x": 8,
+          "n": 144,
+          "p": 0.05555555555555555,
+          "lo": 0.028416607888748453,
+          "hi": 0.10579106957172865
+        },
+        "others": {
+          "x": 9,
+          "n": 40,
+          "p": 0.225,
+          "lo": 0.12316091323540743,
+          "hi": 0.37503096742310027
+        },
+        "other_centres": [
+          "Barcelona",
+          "Riyadh"
+        ],
+        "fisher_exact_p": 0.0029846265980608628,
+        "risk_ratio_others_vs_morgantown": {
+          "rr": 4.05,
+          "lo": 1.670452736328455,
+          "hi": 9.819194307796828
+        }
+      },
+      "consortium_reference": {
+        "x": 25,
+        "n": 300,
+        "p": 0.08333333333333333,
+        "lo": 0.057080874056394275,
+        "hi": 0.12012160196406074,
+        "note": "reference only; includes Morgantown, Barcelona and Riyadh patients"
+      },
+      "sensitivity": {
+        "leave_one_out": [
+          {
+            "removed": "Morgantown",
+            "n_centres": 2,
+            "events": 9,
+            "patients": 40,
+            "crude_total": {
+              "x": 9,
+              "n": 40,
+              "p": 0.225,
+              "lo": 0.12316091323540743,
+              "hi": 0.37503096742310027
+            },
+            "homogeneity_exact_p": 0.05723712370384294,
+            "model": null,
+            "all_zero": null
+          },
+          {
+            "removed": "Barcelona",
+            "n_centres": 2,
+            "events": 14,
+            "patients": 159,
+            "crude_total": {
+              "x": 14,
+              "n": 159,
+              "p": 0.0880503144654088,
+              "lo": 0.053173773270627,
+              "hi": 0.14236278757383816
+            },
+            "homogeneity_exact_p": 0.00048374496194061547,
+            "model": null,
+            "all_zero": null
+          },
+          {
+            "removed": "Riyadh",
+            "n_centres": 2,
+            "events": 11,
+            "patients": 169,
+            "crude_total": {
+              "x": 11,
+              "n": 169,
+              "p": 0.0650887573964497,
+              "lo": 0.03672990367085314,
+              "hi": 0.11277970471252713
+            },
+            "homogeneity_exact_p": 0.20998400703240278,
+            "model": null,
+            "all_zero": null
+          }
+        ],
+        "with_small_centres": {
+          "added": [
+            "Paris",
+            "Chongqing",
+            "Cleveland"
+          ],
+          "n_centres": 6,
+          "events": 19,
+          "patients": 200,
+          "small_centres": [
+            {
+              "centre": "Paris",
+              "x": 0,
+              "n": 5,
+              "p": 0.0,
+              "lo": 0.0,
+              "hi": 0.43448246478317476
+            },
+            {
+              "centre": "Chongqing",
+              "x": 0,
+              "n": 4,
+              "p": 0.0,
+              "lo": 0.0,
+              "hi": 0.4898908364545973
+            },
+            {
+              "centre": "Cleveland",
+              "x": 2,
+              "n": 7,
+              "p": 0.2857142857142857,
+              "lo": 0.08221892400405678,
+              "hi": 0.6410655481673808
+            }
+          ],
+          "crude_total": {
+            "x": 19,
+            "n": 200,
+            "p": 0.095,
+            "lo": 0.06166310271738653,
+            "hi": 0.1436016116481994
+          },
+          "homogeneity_exact_p": 0.0020934809188872263,
+          "model": {
+            "k": 6,
+            "events": 19,
+            "n": 200,
+            "mu_logit": -1.977267907353939,
+            "tau2": 0.7299699677647753,
+            "tau": 0.8543827993146721,
+            "proportion_typical_centre": 0.12161038199334506,
+            "ci_low": 0.0301626390992203,
+            "ci_high": 0.28470285530115624,
+            "ci_method": "profile likelihood (95%)",
+            "proportion_marginal_mean": 0.14909381107142441,
+            "loglik": -11.743794741723473,
+            "loglik_tau0": -14.531797573145086,
+            "lrt_tau2": 5.576005662843226,
+            "p_lrt_tau2_halved": 0.009104102708097313,
+            "quadrature_nodes": 40,
+            "prediction_interval_95": {
+              "lo": 0.006974919662294442,
+              "hi": 0.7318245357746064,
+              "method": "expit(mu ± t(k-2) sqrt(tau2 + se2)); se from the profile interval"
+            }
+          },
+          "all_zero": null
+        }
+      }
+    },
+    "renal_failure_with_dialysis": {
+      "n_centres": 1,
+      "events": 3,
+      "patients": 15,
+      "centres": [
+        {
+          "centre": "Riyadh",
+          "x": 3,
+          "n": 15,
+          "p": 0.2,
+          "lo": 0.07047549346981563,
+          "hi": 0.45185448715169363
+        }
+      ],
+      "crude_total": {
+        "x": 3,
+        "n": 15,
+        "p": 0.2,
+        "lo": 0.07047549346981563,
+        "hi": 0.45185448715169363
+      },
+      "not_reported": [
+        "Morgantown",
+        "Barcelona",
+        "Chicago",
+        "Rochester"
+      ],
+      "not_verified_on_pdf": [],
+      "morgantown_vs_others": {
+        "done": false,
+        "reason": "Morgantown or the other centres do not report this outcome"
+      },
+      "consortium_reference": {
+        "x": 5,
+        "n": 300,
+        "p": 0.016666666666666666,
+        "lo": 0.00713947735063333,
+        "hi": 0.0384153948330945,
+        "note": "reference only; includes Morgantown, Barcelona and Riyadh patients"
+      },
+      "sensitivity": {
+        "with_small_centres": {
+          "added": [
+            "Chongqing"
+          ],
+          "n_centres": 2,
+          "events": 3,
+          "patients": 19,
+          "small_centres": [
+            {
+              "centre": "Chongqing",
+              "x": 0,
+              "n": 4,
+              "p": 0.0,
+              "lo": 0.0,
+              "hi": 0.4898908364545973
+            }
+          ],
+          "crude_total": {
+            "x": 3,
+            "n": 19,
+            "p": 0.15789473684210525,
+            "lo": 0.05520471638534141,
+            "hi": 0.37565475270329074
+          },
+          "homogeneity_exact_p": 0.9999999999999983,
+          "model": null,
+          "all_zero": null
+        }
+      }
+    },
+    "conversion_to_sternotomy": {
+      "n_centres": 5,
+      "events": 0,
+      "patients": 227,
+      "centres": [
+        {
+          "centre": "Morgantown",
+          "x": 0,
+          "n": 144,
+          "p": 0.0,
+          "lo": 0.0,
+          "hi": 0.025983637143036746
+        },
+        {
+          "centre": "Barcelona",
+          "x": 0,
+          "n": 25,
+          "p": 0.0,
+          "lo": 1.3877787807814457e-17,
+          "hi": 0.13319225093904846
+        },
+        {
+          "centre": "Riyadh",
+          "x": 0,
+          "n": 15,
+          "p": 0.0,
+          "lo": 0.0,
+          "hi": 0.20388330103584862
+        },
+        {
+          "centre": "Chicago",
+          "x": 0,
+          "n": 33,
+          "p": 0.0,
+          "lo": 0.0,
+          "hi": 0.10426999754245206
+        },
+        {
+          "centre": "Rochester",
+          "x": 0,
+          "n": 10,
+          "p": 0.0,
+          "lo": 0.0,
+          "hi": 0.2775327998628892
+        }
+      ],
+      "crude_total": {
+        "x": 0,
+        "n": 227,
+        "p": 0.0,
+        "lo": 0.0,
+        "hi": 0.016641113083928197
+      },
+      "all_zero": {
+        "events": 0,
+        "n": 227,
+        "upper_limit_97_5_one_sided": 0.01611924211339213,
+        "method": "Clopper-Pearson exact"
+      },
+      "homogeneity_exact_p": null,
+      "model": null,
+      "not_reported": [],
+      "not_verified_on_pdf": [
+        "Rochester"
+      ],
+      "morgantown_vs_others": {
+        "done": true,
+        "morgantown": {
+          "x": 0,
+          "n": 144,
+          "p": 0.0,
+          "lo": 0.0,
+          "hi": 0.025983637143036746
+        },
+        "others": {
+          "x": 0,
+          "n": 83,
+          "p": 0.0,
+          "lo": 3.469446951953614e-18,
+          "hi": 0.04423530964197385
+        },
+        "other_centres": [
+          "Barcelona",
+          "Riyadh",
+          "Chicago",
+          "Rochester"
+        ],
+        "fisher_exact_p": 1.0,
+        "risk_ratio_others_vs_morgantown": null,
+        "risk_ratio_note": "a cell is zero: proportions and Fisher test only"
+      },
+      "consortium_reference": {
+        "x": 0,
+        "n": 300,
+        "p": 0.0,
+        "lo": 8.673617379884035e-19,
+        "hi": 0.012642971224546034,
+        "note": "reference only; includes Morgantown, Barcelona and Riyadh patients"
+      },
+      "sensitivity": {
+        "leave_one_out": [
+          {
+            "removed": "Morgantown",
+            "n_centres": 4,
+            "events": 0,
+            "patients": 83,
+            "crude_total": {
+              "x": 0,
+              "n": 83,
+              "p": 0.0,
+              "lo": 3.469446951953614e-18,
+              "hi": 0.04423530964197385
+            },
+            "homogeneity_exact_p": null,
+            "model": null,
+            "all_zero": {
+              "events": 0,
+              "n": 83,
+              "upper_limit_97_5_one_sided": 0.0434711521664418,
+              "method": "Clopper-Pearson exact"
+            }
+          },
+          {
+            "removed": "Barcelona",
+            "n_centres": 4,
+            "events": 0,
+            "patients": 202,
+            "crude_total": {
+              "x": 0,
+              "n": 202,
+              "p": 0.0,
+              "lo": 0.0,
+              "hi": 0.01866222112252115
+            },
+            "homogeneity_exact_p": null,
+            "model": null,
+            "all_zero": {
+              "events": 0,
+              "n": 202,
+              "upper_limit_97_5_one_sided": 0.01809604359184076,
+              "method": "Clopper-Pearson exact"
+            }
+          },
+          {
+            "removed": "Riyadh",
+            "n_centres": 4,
+            "events": 0,
+            "patients": 212,
+            "crude_total": {
+              "x": 0,
+              "n": 212,
+              "p": 0.0,
+              "lo": 0.0,
+              "hi": 0.017797594779441046
+            },
+            "homogeneity_exact_p": null,
+            "model": null,
+            "all_zero": {
+              "events": 0,
+              "n": 212,
+              "upper_limit_97_5_one_sided": 0.017249862516595875,
+              "method": "Clopper-Pearson exact"
+            }
+          },
+          {
+            "removed": "Chicago",
+            "n_centres": 4,
+            "events": 0,
+            "patients": 194,
+            "crude_total": {
+              "x": 0,
+              "n": 194,
+              "p": 0.0,
+              "lo": 0.0,
+              "hi": 0.019416854503563286
+            },
+            "homogeneity_exact_p": null,
+            "model": null,
+            "all_zero": {
+              "events": 0,
+              "n": 194,
+              "upper_limit_97_5_one_sided": 0.018835200849895994,
+              "method": "Clopper-Pearson exact"
+            }
+          },
+          {
+            "removed": "Rochester",
+            "n_centres": 4,
+            "events": 0,
+            "patients": 217,
+            "crude_total": {
+              "x": 0,
+              "n": 217,
+              "p": 0.0,
+              "lo": 0.0,
+              "hi": 0.017394645195733326
+            },
+            "homogeneity_exact_p": null,
+            "model": null,
+            "all_zero": {
+              "events": 0,
+              "n": 217,
+              "upper_limit_97_5_one_sided": 0.016855769217811515,
+              "method": "Clopper-Pearson exact"
+            }
+          }
+        ],
+        "only_centres_verified_on_pdf": {
+          "n_centres": 4,
+          "events": 0,
+          "patients": 217,
+          "crude_total": {
+            "x": 0,
+            "n": 217,
+            "p": 0.0,
+            "lo": 0.0,
+            "hi": 0.017394645195733326
+          },
+          "homogeneity_exact_p": null,
+          "model": null,
+          "all_zero": {
+            "events": 0,
+            "n": 217,
+            "upper_limit_97_5_one_sided": 0.016855769217811515,
+            "method": "Clopper-Pearson exact"
+          }
+        },
+        "with_small_centres": {
+          "added": [
+            "Paris",
+            "London Ontario",
+            "Chongqing",
+            "Taipei",
+            "Cleveland"
+          ],
+          "n_centres": 10,
+          "events": 1,
+          "patients": 253,
+          "small_centres": [
+            {
+              "centre": "Paris",
+              "x": 0,
+              "n": 5,
+              "p": 0.0,
+              "lo": 0.0,
+              "hi": 0.43448246478317476
+            },
+            {
+              "centre": "London Ontario",
+              "x": 0,
+              "n": 2,
+              "p": 0.0,
+              "lo": 0.0,
+              "hi": 0.6576197724933469
+            },
+            {
+              "centre": "Chongqing",
+              "x": 0,
+              "n": 4,
+              "p": 0.0,
+              "lo": 0.0,
+              "hi": 0.4898908364545973
+            },
+            {
+              "centre": "Taipei",
+              "x": 0,
+              "n": 8,
+              "p": 0.0,
+              "lo": 0.0,
+              "hi": 0.32440756488388023
+            },
+            {
+              "centre": "Cleveland",
+              "x": 1,
+              "n": 7,
+              "p": 0.14285714285714285,
+              "lo": 0.02567962434474355,
+              "hi": 0.5131278292743189
+            }
+          ],
+          "crude_total": {
+            "x": 1,
+            "n": 253,
+            "p": 0.003952569169960474,
+            "lo": 0.0006980665888153704,
+            "hi": 0.022045375406552513
+          },
+          "homogeneity_exact_p": 0.07114624505928233,
+          "model": {
+            "k": 10,
+            "events": 1,
+            "n": 253,
+            "mu_logit": -6.973688711388818,
+            "tau2": 5.967713941786593,
+            "tau": 2.4428904891105114,
+            "proportion_typical_centre": 0.0009353175444360165,
+            "ci_low": 9.819636014331429e-11,
+            "ci_high": 0.018564059678785407,
+            "ci_method": "profile likelihood (95%)",
+            "proportion_marginal_mean": 0.011683239919439106,
+            "loglik": -4.201361240129094,
+            "loglik_tau0": -4.585500446128633,
+            "lrt_tau2": 0.7682784119990789,
+            "p_lrt_tau2_halved": 0.19037508340189752,
+            "quadrature_nodes": 40,
+            "ci_note": "lower limit practically zero: at very low intercepts the profile is governed by very large tau, where the 40-node non-adaptive quadrature is less accurate",
+            "prediction_interval_95": {
+              "lo": 3.2965879651271977e-09,
+              "hi": 0.9962528309142984,
+              "method": "expit(mu ± t(k-2) sqrt(tau2 + se2)); se from the profile interval"
+            }
+          },
+          "all_zero": null
+        }
+      }
+    }
+  }
+}

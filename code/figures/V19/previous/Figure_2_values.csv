@@ -1,0 +1,21 @@
+block,label,group,risk,n,observed_deaths,observed_is_a_count,expected_deaths,oe,lo,hi,drawn
+Robotic aortic valve replacement,International consortium (Badhwar 2024),RAVR,,212,2,True,3.6039999999999996,0.5549389567147615,0.06720568217091148,2.0046303184583687,point
+Robotic aortic valve replacement,Chicago (Kitahara 2025),RAVR,,33,0,True,0.7589999999999999,0.0,0.0,4.860183734010456,"upper limit only, arrow towards zero"
+Robotic aortic valve replacement,Robotic cohorts together,RAVR pooled,,245,2,True,4.3629999999999995,0.4584001833600734,0.055514388848032316,1.655899075801962,diamond spanning the 95% CI
+Surgical arms of the randomized trials,PARTNER 3,SAVR arm,low,454,5,True,8.626,0.5796429399489914,0.18820848482708333,1.3526932621519443,point
+Surgical arms of the randomized trials,Evolut Low Risk,SAVR arm,low,678,8.814,False,12.882,0.6842105263157895,0.30979927291307957,1.3072716863598688,point
+Surgical arms of the randomized trials,NOTION,SAVR arm,low,134,5,True,4.154,1.203659123736158,0.3908248411455033,2.8089388732120053,point
+Surgical arms of the randomized trials,SURTAVI,SAVR arm,intermediate,796,13.532,False,35.82,0.37777777777777777,0.20407932034209697,0.6393476325439768,point
+Surgical arms of the randomized trials,PARTNER 2A,SAVR arm,intermediate,1021,41,True,59.218,0.6923570535985679,0.4968473752652112,0.9392605215599128,point
+Surgical arms of the randomized trials,CoreValve US High Risk,SAVR arm,high,357,16,True,26.775,0.5975723622782446,0.34156423729753593,0.9704200783402779,point
+Surgical arms of the randomized trials,PARTNER 1A,SAVR arm,high,351,22,True,41.067,0.5357099374193391,0.33572656566658415,0.8110712831988028,point
+Surgical arms of the randomized trials,All surgical arms,SAVR pooled,,3791,111.346,False,188.542,0.5905633757995566,0.48597737443452493,0.7109857428784665,diamond spanning the 95% CI
+Transcatheter arms of the same trials,PARTNER 3,TAVI arm,low,496,2,True,9.424,0.21222410865874364,0.025701324123935162,0.7666264503102674,"point, lower limit outside the axis (arrow)"
+Transcatheter arms of the same trials,Evolut Low Risk,TAVI arm,low,725,3.625,False,13.775,0.2631578947368421,0.06566695859370739,0.7038217774111118,point
+Transcatheter arms of the same trials,NOTION,TAVI arm,low,142,3,True,4.118,0.7285089849441476,0.1502360667546385,2.1290124015887137,point
+Transcatheter arms of the same trials,SURTAVI,TAVI arm,intermediate,864,19.008000000000003,False,38.016000000000005,0.5,0.3010689263197455,0.7807400910371558,point
+Transcatheter arms of the same trials,PARTNER 2A,TAVI arm,intermediate,1011,39,True,58.638000000000005,0.6650977182032128,0.47294949502773753,0.9092104755590715,point
+Transcatheter arms of the same trials,CoreValve US High Risk,TAVI arm,high,390,13,True,28.47,0.4566210045662101,0.24313145384628737,0.7808358243118677,point
+Transcatheter arms of the same trials,PARTNER 1A,TAVI arm,high,348,12,True,41.06400000000001,0.2922267679719462,0.15099783529909938,0.5104613541831521,point
+Transcatheter arms of the same trials,All transcatheter arms,TAVI pooled,,3976,91.63300000000001,False,193.505,0.47354331929407517,0.3815692170006416,0.5809951362230166,diamond spanning the 95% CI
+Reference band,All surgical arms,band,,,,,,0.5905633757995566,0.48597737443452493,0.7109857428784665,shaded band

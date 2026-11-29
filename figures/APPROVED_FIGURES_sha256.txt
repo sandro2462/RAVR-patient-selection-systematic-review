@@ -1,0 +1,13 @@
+# Approved publication figures (PDF), supplied by the principal investigator on 28 November 2026.
+# Stored exactly as supplied; SHA-256 computed on the supplied files and verified on the stored copies (identical).
+# Figures 1 to 3, the graphical abstract and Supplementary Figure S2 are byte-identical to the PDF files
+# already in this folder, produced by code/figures/V19/. Supplementary Figures S1 and S3 are vector PDF files
+# converted from the SVG files of this folder; they embed Liberation Sans (metric-compatible with Arial)
+# because the conversion machine had no Arial font. Supplied file name in the right-hand column where it differs.
+0e5ba5d7676afd6874abe49210e7e1cf5df03631b7b52f6f2a573f3bf464db1b  Figure_1.pdf
+1c55e8ff3d2d8c65cd254deffb1c296bd76da39ac5e2d48aed1250c383328d56  Figure_2.pdf
+6b57e5a0ddfa2905bbfd6d41148b2b5546c2bb02d77e73d058cfee872056ac37  Figure_3.pdf
+8c8fbd57188b52c502e6cac89878eebdef5854f1d527e7374c08a1f751291381  Graphical_Abstract_EHJ.pdf
+fa6f624b757369a00405e126b0162ddcc903612a057b00e41f383cfb3b6a48ff  Supplementary_Figure_S1.pdf  (supplied as Supplementary_Figure_S1_4.pdf)
+9bdca1ade7f8bc56b89c5a98105f79d85cd69d4a9e046d0b940a3e2deecf2cb8  Supplementary_Figure_S2.pdf
+44bd807e546ca0e8132fad3ba9f3cb6459cff51821cf356cc5957e21be75ae62  Supplementary_Figure_S3.pdf

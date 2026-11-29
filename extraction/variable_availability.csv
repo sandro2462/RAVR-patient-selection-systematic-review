@@ -1,0 +1,49 @@
+domain,canonical_variable,publications_reporting,cohort_families_reporting,independent_cohorts_reporting,independent_cohorts,patients_in_independent_cohorts_reporting,patients_in_independent_cohorts_total,publication_level_missingness_pct,statistics_used,definitions_given
+demography,age,24,10,11,Balkhy 2018 R0235 (1 of 1); Folliguet 2005 R0032 (5 of 5); Honda 2026 R0620 (1 of 1); Kitahara 2025 R0548 (33 of 33); Koprivanac 2026 R0643 (7 of 7); Nagaoka 2020 R0288 (2 of 2); Sun 2022 R0371 (4 of 4); Toubat 2026 R0629 (1 of 1); Wei 2025 R0530 (300 of 300); Wei 2025 R0538 (8 of 8); Yoshikawa 2023 R0432 (1 of 2),363,364,0.3,individual_values:23; mean_sd:11; median_iqr:4; range:3,0
+demography,sex,22,10,11,Balkhy 2018 R0235 (1 of 1); Folliguet 2005 R0032 (5 of 5); Honda 2026 R0620 (1 of 1); Kitahara 2025 R0548 (1 of 33); Koprivanac 2026 R0643 (7 of 7); Nagaoka 2020 R0288 (2 of 2); Sun 2022 R0371 (4 of 4); Toubat 2026 R0629 (1 of 1); Wei 2025 R0530 (300 of 300); Wei 2025 R0538 (8 of 8); Yoshikawa 2023 R0432 (1 of 2),331,364,9.1,individual_values:23; n_pct:9; n_only:3,0
+cardiac_status,valve_lesion,23,9,10,Balkhy 2018 R0235 (1 of 1); Folliguet 2005 R0032 (5 of 5); Honda 2026 R0620 (1 of 1); Kitahara 2025 R0548 (33 of 33); Koprivanac 2026 R0643 (7 of 7); Nagaoka 2020 R0288 (2 of 2); Sun 2022 R0371 (4 of 4); Toubat 2026 R0629 (1 of 1); Wei 2025 R0530 (300 of 300); Yoshikawa 2023 R0432 (1 of 2),355,364,2.5,n_pct:25; individual_values:20; n_only:9; pct_only:5,0
+cardiac_status,lvef,19,7,8,Balkhy 2018 R0235 (1 of 1); Honda 2026 R0620 (1 of 1); Kitahara 2025 R0548 (1 of 33); Koprivanac 2026 R0643 (7 of 7); Nagaoka 2020 R0288 (2 of 2); Toubat 2026 R0629 (1 of 1); Wei 2025 R0530 (300 of 300); Wei 2025 R0538 (8 of 8),321,364,11.8,individual_values:15; n_only:6; n_pct:5; median_iqr:5; median_range:2; mean_sd:1,1
+anatomy,annulus_root_dimensions,8,5,4,Balkhy 2018 R0235 (1 of 1); Honda 2026 R0620 (1 of 1); Toubat 2026 R0629 (1 of 1); Yoshikawa 2023 R0432 (2 of 2),5,364,98.6,individual_values:8; n_only:4,0
+anatomy,bicuspid_valve,11,4,4,Honda 2026 R0620 (1 of 1); Koprivanac 2026 R0643 (7 of 7); Wei 2025 R0530 (300 of 300); Yoshikawa 2023 R0432 (1 of 2),309,364,15.1,n_pct:9; individual_values:5; n_only:2; pct_only:1,0
+cardiac_status,nyha,12,4,4,Nagaoka 2020 R0288 (2 of 2); Toubat 2026 R0629 (1 of 1); Wei 2025 R0530 (300 of 300); Wei 2025 R0538 (8 of 8),311,364,14.6,n_pct:16; individual_values:4; median_range:2,0
+cardiac_status,unmapped,9,5,4,Honda 2026 R0620 (1 of 1); Koprivanac 2026 R0643 (7 of 7); Sun 2022 R0371 (4 of 4); Toubat 2026 R0629 (1 of 1),13,364,96.4,individual_values:5; n_only:3; n_pct:2,1
+demography,bsa,4,4,4,Nagaoka 2020 R0288 (2 of 2); Sun 2022 R0371 (4 of 4); Toubat 2026 R0629 (1 of 1); Wei 2025 R0538 (8 of 8),15,364,95.9,individual_values:6; mean_sd:2,0
+anatomy,chest_wall_thoracic_anatomy,4,4,3,Honda 2026 R0620 (1 of 1); Nagaoka 2020 R0288 (2 of 2); Yoshikawa 2023 R0432 (1 of 2),4,364,98.9,individual_values:8,1
+cardiac_status,valve_gradient_area,8,4,3,Nagaoka 2020 R0288 (2 of 2); Toubat 2026 R0629 (1 of 1); Wei 2025 R0530 (300 of 300),303,364,16.8,individual_values:9; median_iqr:4; n_only:2,0
+comorbidity,coronary_disease,7,4,3,Toubat 2026 R0629 (1 of 1); Wei 2025 R0530 (300 of 300); Wei 2025 R0538 (8 of 8),309,364,15.1,individual_values:7; n_pct:5,1
+demography,bmi,10,3,3,Koprivanac 2026 R0643 (7 of 7); Nagaoka 2020 R0288 (2 of 2); Wei 2025 R0530 (300 of 300),309,364,15.1,individual_values:7; mean_sd:5; median_iqr:3; range:2,0
+operative_risk,sts_prom,10,3,3,Kitahara 2025 R0548 (33 of 33); Toubat 2026 R0629 (1 of 1); Wei 2025 R0530 (300 of 300),334,364,8.2,mean_sd:5; individual_values:5; median_iqr:3,1
+other,unmapped,5,4,3,Honda 2026 R0620 (1 of 1); Sun 2022 R0371 (4 of 4); Wei 2025 R0538 (8 of 8),13,364,96.4,individual_values:15; n_pct:2,3
+anatomy,ascending_aorta,2,2,2,Nagaoka 2020 R0288 (2 of 2); Yoshikawa 2023 R0432 (1 of 2),3,364,99.2,individual_values:5,1
+anatomy,calcification,3,3,2,Nagaoka 2020 R0288 (2 of 2); Toubat 2026 R0629 (1 of 1),3,364,99.2,individual_values:2; n_only:1,0
+cardiac_status,mitral_tricuspid_regurgitation,7,2,2,Honda 2026 R0620 (1 of 1); Wei 2025 R0530 (300 of 300),301,364,17.3,n_pct:8; individual_values:3; n_only:2,0
+comorbidity,cerebrovascular_disease,10,2,2,Wei 2025 R0530 (300 of 300); Wei 2025 R0538 (8 of 8),308,364,15.4,n_pct:6; n_only:3; individual_values:2,0
+comorbidity,hypertension,9,3,2,Toubat 2026 R0629 (1 of 1); Wei 2025 R0530 (300 of 300),301,364,17.3,n_pct:6; individual_values:4,0
+comorbidity,peripheral_vascular_disease,4,2,2,Wei 2025 R0530 (300 of 300); Wei 2025 R0538 (8 of 8),308,364,15.4,n_pct:3; n_only:1,0
+comorbidity,renal_disease,8,2,2,Wei 2025 R0530 (300 of 300); Wei 2025 R0538 (8 of 8),308,364,15.4,n_pct:6; individual_values:2; n_only:1,1
+comorbidity,unmapped,9,4,2,Koprivanac 2026 R0643 (7 of 7); Nagaoka 2020 R0288 (2 of 2),9,364,97.5,individual_values:11; n_only:7,0
+demography,height,3,3,2,Nagaoka 2020 R0288 (2 of 2); Sun 2022 R0371 (4 of 4),6,364,98.4,individual_values:5; median_iqr:1; mean_sd:1,0
+demography,weight,3,3,2,Nagaoka 2020 R0288 (2 of 2); Sun 2022 R0371 (4 of 4),6,364,98.4,individual_values:5; median_iqr:1; mean_sd:1,0
+cardiac_status,lv_dimensions,2,2,1,Honda 2026 R0620 (1 of 1),1,364,99.7,mean_sd:2; individual_values:2,0
+cardiac_status,prior_cardiac_surgery,1,1,1,Kitahara 2025 R0548 (33 of 33),33,364,90.9,n_pct:1,0
+cardiac_status,urgency,3,2,1,Toubat 2026 R0629 (1 of 1),1,364,99.7,n_only:2; individual_values:1,0
+comorbidity,aortic_dissection,1,1,1,Honda 2026 R0620 (1 of 1),1,364,99.7,individual_values:4,0
+comorbidity,atrial_fibrillation,8,1,1,Wei 2025 R0530 (300 of 300),300,364,17.6,n_only:4; individual_values:3; n_pct:3,0
+comorbidity,chronic_lung_disease,7,3,1,Wei 2025 R0538 (8 of 8),8,364,97.8,individual_values:4; n_only:3; n_pct:1,0
+comorbidity,diabetes,7,1,1,Wei 2025 R0530 (300 of 300),300,364,17.6,n_pct:6; individual_values:2,0
+comorbidity,dyslipidaemia,4,2,1,Toubat 2026 R0629 (1 of 1),1,364,99.7,individual_values:3; n_pct:1,0
+comorbidity,pacemaker,3,1,1,Wei 2025 R0530 (300 of 300),300,364,17.6,n_pct:2; individual_values:1,0
+comorbidity,smoking,1,1,1,Wei 2025 R0538 (8 of 8),8,364,97.8,n_pct:1,0
+demography,race,2,1,1,Wei 2025 R0530 (300 of 300),300,364,17.6,n_pct:2,0
+operative_risk,euroscore_ii,2,2,1,Wei 2025 R0538 (8 of 8),8,364,97.8,mean_sd:1; median_iqr:1,0
+operative_risk,sts_morbidity_mortality,4,1,1,Wei 2025 R0530 (300 of 300),300,364,17.6,mean_sd:3; median_iqr:1,0
+operative_risk,unmapped,2,2,1,Toubat 2026 R0629 (1 of 1),1,364,99.7,individual_values:2,0
+cardiac_status,cardiomyopathy,3,1,0,,0,364,100.0,individual_values:2; n_pct:1,0
+cardiac_status,heart_failure,4,1,0,,0,364,100.0,n_only:2; individual_values:1; n_pct:1,0
+cardiac_status,pulmonary_hypertension,3,1,0,,0,364,100.0,n_only:2; n_pct:1,0
+comorbidity,creatinine,1,1,0,,0,364,100.0,median_iqr:1,0
+comorbidity,liver_disease,1,1,0,,0,364,100.0,n_pct:2,0
+comorbidity,sleep_apnoea,2,1,0,,0,364,100.0,individual_values:2,0
+comorbidity,vascular_disease_undefined,1,1,0,,0,364,100.0,n_pct:2,0
+operative_risk,frailty,3,1,0,,0,364,100.0,n_only:2; individual_values:1,0
+operative_risk,sts_risk_category,1,1,0,,0,364,100.0,n_pct:6,0

@@ -1,0 +1,26 @@
+"JBI checklist for case series (10 items), answers of each appraiser as returned"
+report,patients,A_item1,A_item2,A_item3,A_item4,A_item5,A_item6,A_item7,A_item8,A_item9,A_item10,A_overall,B_item1,B_item2,B_item3,B_item4,B_item5,B_item6,B_item7,B_item8,B_item9,B_item10,B_overall
+Badhwar 2021,20,Yes,Yes,Yes,Yes,Unclear,Yes,Yes,Yes,Yes,Unclear,Include,Yes,Yes,Yes,Yes,Unclear,Yes,Yes,Yes,Yes,Yes,Include with caution
+Wei 2022,50,Yes,Yes,Yes,Yes,Yes,Unclear,Yes,Yes,Yes,Yes,Include,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Include
+Pereda 2022,2,Unclear,Unclear,Yes,Unclear,Unclear,Yes,Unclear,Unclear,Yes,Yes,Include with caution,Unclear,Yes,Yes,Yes,Unclear,Yes,Yes,Yes,Yes,Not applicable,High concern
+Darehzereshki 2023,170,Not applicable,Unclear,Yes,Yes,Unclear,Unclear,Unclear,Yes,Yes,Yes,Include,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Include with caution
+Badhwar 2024,212,Yes,Yes,Yes,Yes,Unclear,Yes,Yes,Yes,Yes,Unclear,Include,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Include with caution
+Wei 2025,300,Yes,Yes,Yes,Yes,Unclear,Yes,Yes,Yes,Yes,Yes,Include,Yes,Yes,Yes,Yes,Unclear,Yes,Yes,Yes,Yes,Yes,Include with caution
+Sandoval 2025,25,Yes,Yes,Yes,Yes,Unclear,Yes,Yes,Yes,Yes,Yes,Include,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Include with caution
+Khaliel 2025,15,Yes,Unclear,Yes,Yes,Unclear,Yes,Yes,Yes,Yes,Yes,Include,Yes,Yes,Yes,Yes,Unclear,Yes,Yes,Yes,Yes,Yes,Include with caution
+Kitahara 2025a,33,Unclear,Unclear,Yes,Unclear,Unclear,Unclear,Yes,Yes,Yes,Yes,Include with caution,Unclear,Yes,Yes,Yes,Unclear,Yes,Yes,Yes,Yes,Yes,Include with caution
+Folliguet 2005,5,No,Unclear,Yes,Unclear,Unclear,Yes,No,Yes,Yes,Yes,Include with caution,No,Yes,Yes,Yes,Unclear,Yes,Yes,Yes,Yes,Yes,High concern
+Nagaoka 2020,2,Yes,Yes,Yes,Unclear,Unclear,Yes,Unclear,Yes,Yes,Yes,Include,Yes,Yes,Yes,Unclear,Unclear,Yes,Yes,Yes,Yes,Not applicable,High concern
+Sun 2022,4,Yes,Unclear,Yes,Unclear,Unclear,Yes,Unclear,Yes,Yes,Yes,Include,No,Yes,Yes,Yes,Unclear,Yes,Yes,Yes,Yes,Yes,Include with caution
+Yoshikawa 2023,2,Unclear,Unclear,Yes,Unclear,Unclear,Yes,Unclear,Yes,Unclear,Yes,Include with caution,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Not applicable,High concern
+Koprivanac 2026,7,Unclear,Unclear,Yes,Unclear,Unclear,Yes,Unclear,Yes,Yes,Yes,Include with caution,Yes,Yes,Yes,Yes,Unclear,Yes,Yes,Yes,Yes,Yes,Include with caution
+Danesh 2025,10,Unclear,Unclear,Yes,Yes,Unclear,Yes,Yes,Unclear,Yes,Unclear,High concern,Unclear,Unclear,Unclear,Yes,Unclear,Yes,Yes,Unclear,Yes,Unclear,High concern
+
+"ROBINS-I (7 domains), answers of each appraiser as returned"
+report,appraiser,D1,D2,D3,D4,D5,D6,D7,overall
+Jagadeesan 2025,A,Serious,Moderate,Low,Low,Moderate,Moderate,Moderate,Serious
+Jagadeesan 2025,B,Moderate,Moderate,Low,Low,Low,Moderate,Low,Moderate
+Wei LY 2025,A,Serious,Moderate,Moderate,Low,Low,Moderate,Low,Serious
+Wei LY 2025,B,Serious,Moderate,Low,Low,Low,Moderate,Low,Serious
+
+"Note: the ""Yes (count)"" typed in the returned workbooks is not used; counts are computed from the item answers (see Table_S11_verification_from_item_answers.csv). Free-text comments are not distributed."

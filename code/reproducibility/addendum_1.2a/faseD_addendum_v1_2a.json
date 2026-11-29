@@ -1,0 +1,242 @@
+{
+ "version": "1.2a",
+ "date": "2026-11-22",
+ "reads": "faseD_risultati.json of version 1.2 (unchanged)",
+ "new_inputs_to_confirm": [
+  {
+   "key": "consortium.male",
+   "value": 202,
+   "of": 300,
+   "source": "Wei 2025 (Eur J Cardiothorac Surg, ezaf103)",
+   "page": 5,
+   "quote": "Gender (Male) 202 (67.33%)",
+   "checked": "page image, 22 Nov 2026"
+  },
+  {
+   "key": "consortium.leak_more_than_mild",
+   "value": 0,
+   "of": 300,
+   "source": "Wei 2025 (Eur J Cardiothorac Surg, ezaf103)",
+   "page": 5,
+   "quote": "Paravalvular leak 0: 292 (97.3%); 1+: 8 (2.7%); 2+: 0 (0%); 3+: 0 (0%); 4+: 0 (0%)",
+   "checked": "page image, 22 Nov 2026"
+  },
+  {
+   "key": "direct.tavi_alternative_access",
+   "value": 11,
+   "of": 144,
+   "source": "Jagadeesan 2025 (Ann Thorac Surg)",
+   "page": 2,
+   "quote": "except for 11 patients (7.6%) undergoing alternative access that required surgical cutdown for carotid or subclavian approaches",
+   "checked": "text layer, 22 Nov 2026; 11 of 144 is 7.6%, 11 of 431 is 2.6%: the denominator is the matched group"
+  },
+  {
+   "key": "direct.presented",
+   "value": "2024-01-27",
+   "of": null,
+   "source": "Jagadeesan 2025 (Ann Thorac Surg)",
+   "page": 1,
+   "quote": "Presented at the Sixtieth Annual Meeting of The Society of Thoracic Surgeons, San Antonio, TX, Jan 27-29, 2024",
+   "checked": "text layer, 22 Nov 2026"
+  },
+  {
+   "key": "direct.vascular_complications_tavi",
+   "value": 13,
+   "of": 144,
+   "source": "Jagadeesan 2025 (Ann Thorac Surg)",
+   "page": 7,
+   "quote": "Vascular complication 0 (0.0) 13 (9.0) <.0001",
+   "checked": "text layer, 22 Nov 2026"
+  },
+  {
+   "key": "direct.length_of_stay_days",
+   "value": [
+    5,
+    2
+   ],
+   "of": null,
+   "source": "Jagadeesan 2025 (Ann Thorac Surg)",
+   "page": 7,
+   "quote": "Length of stay, d 5 (4-7) 2 (1-3) <.0001",
+   "checked": "text layer, 22 Nov 2026; RAVR first, TAVI second"
+  },
+  {
+   "key": "direct.abstract_sts_below_8",
+   "value": "all matched patients",
+   "of": null,
+   "source": "Jagadeesan 2025 (Ann Thorac Surg)",
+   "page": 1,
+   "quote": "(STS predicted risk of mortality <8%) patients matched in 2 well-balanced groups (144 RAVR vs 144 TAVR)",
+   "checked": "text layer, 22 Nov 2026; Table 1 has five patients per group in the high-risk stratum"
+  }
+ ],
+ "sex": {
+  "women": {
+   "x": 98,
+   "n": 300,
+   "p": 0.32666666666666666,
+   "lo": 0.2760784389482685,
+   "hi": 0.3816377910762407
+  },
+  "men": {
+   "x": 202,
+   "n": 300,
+   "p": 0.6733333333333333,
+   "lo": 0.6183622089237593,
+   "hi": 0.7239215610517313
+  }
+ },
+ "tavi_group_alternative_access": {
+  "x": 11,
+  "n": 144,
+  "p": 0.0763888888888889,
+  "lo": 0.04318732966175298,
+  "hi": 0.13160436291776428
+ },
+ "negative_control_trials_reporting_cardiac_death": {
+  "trials": {
+   "low": "PARTNER 3",
+   "intermediate": "PARTNER 2A",
+   "high": "PARTNER 1A"
+  },
+  "all_cause": {
+   "observed": 18,
+   "expected": 8.633484328119275,
+   "oe": 2.0849056204774663,
+   "lo": 1.2356472051097636,
+   "hi": 3.2950497373202583
+  },
+  "cardiac": {
+   "observed": 4,
+   "expected": 5.099643630850411,
+   "oe": 0.7843685342642196,
+   "lo": 0.2137140264141516,
+   "hi": 2.0082949744658563
+  },
+  "noncardiac": {
+   "observed": 14,
+   "expected": 3.533840697268863,
+   "oe": 3.961695276988556,
+   "lo": 2.165895673287127,
+   "hi": 6.647051504044759
+  },
+  "note": "expected deaths of the TAVI group (strata as printed) from the TAVI arms of PARTNER 3 (low), PARTNER 2A (intermediate) and PARTNER 1A (high), the three trials that report cardiac and non-cardiac death"
+ },
+ "randomised_noncardiac_rate_by_stratum": {
+  "TAVI_low": 0.004920035539760108,
+  "TAVI_intermediate": 0.03702186666666667,
+  "TAVI_high": 0.07046070460704607,
+  "SAVR_low": 0.007729879740980582,
+  "SAVR_intermediate": 0.03156191524490918,
+  "SAVR_high": 0.1016949152542373
+ },
+ "tipping_all_trials": {
+  "deaths_not_stated_as_cardiac": 14,
+  "moved_to_cardiac_for_noncardiac_lower_limit_to_reach_1": 8,
+  "moved_to_cardiac_for_cardiac_lower_limit_to_exceed_1": 7
+ },
+ "tipping_trials_reporting_cardiac_death": {
+  "deaths_not_stated_as_cardiac": 14,
+  "moved_to_cardiac_for_noncardiac_lower_limit_to_reach_1": 6,
+  "moved_to_cardiac_for_cardiac_lower_limit_to_exceed_1": 7
+ },
+ "power_for_halving_of_mortality_whole_range": {
+  "exact_binomial": {
+   "at_low": 0.15852080424674178,
+   "at_high": 0.12896695456379076,
+   "at_world": 0.08076471711889756,
+   "max_published": 0.15852080424674178,
+   "min_published": 0.12896695456379076,
+   "max_up_to_world": 0.15852080424674178
+  },
+  "exact_poisson": {
+   "at_low": 0.0,
+   "at_high": 0.1296322091462715,
+   "at_world": 0.08127682591573046,
+   "max_published": 0.1576650804939465,
+   "n_at_max": 368,
+   "max_up_to_world": 0.1576650804939465
+  },
+  "note": "with the Poisson test no number of deaths is significant at 366 or 367 patients (probability of no death 0.0254 and 0.0251); with the exact binomial test a series without deaths is significant from 366 patients"
+ },
+ "random_effects_reexploration_three_centres": {
+  "refitted": {
+   "k": 3,
+   "events": 17,
+   "n": 184,
+   "mu_logit": -1.8578583309199646,
+   "tau2": 0.8401876660546587,
+   "proportion_typical_centre": 0.13495287626931043,
+   "ci_low": 0.028743798128206103,
+   "ci_high": 0.4647006756623854,
+   "lrt_tau2": 5.604027519561981,
+   "p_lrt_tau2_halved": 0.00895961898823307,
+   "method": "maximum likelihood; each centre integrated with adaptive quadrature (scipy.integrate.quad); profile-likelihood interval"
+  },
+  "phase_e": {
+   "proportion_typical_centre": 0.13496986015415482,
+   "ci_low": 0.02467456526801133,
+   "ci_high": 0.5343595130825073,
+   "tau2": 0.8421183992151854,
+   "p_lrt_tau2_halved": 0.00895642689451397
+  },
+  "estimate_agrees": true,
+  "interval_agrees": false
+ },
+ "random_effects_reexploration_six_centres": {
+  "refitted": {
+   "k": 6,
+   "events": 19,
+   "n": 200,
+   "mu_logit": -1.9776073667002305,
+   "tau2": 0.7299811311477407,
+   "proportion_typical_centre": 0.1215741251631622,
+   "ci_low": 0.03220741941704225,
+   "ci_high": 0.2837460092649484,
+   "lrt_tau2": 5.575950326554192,
+   "p_lrt_tau2_halved": 0.009104390395826717,
+   "method": "maximum likelihood; each centre integrated with adaptive quadrature (scipy.integrate.quad); profile-likelihood interval"
+  },
+  "phase_e": {
+   "proportion_typical_centre": 0.12161038199334506,
+   "ci_low": 0.0301626390992203,
+   "ci_high": 0.28470285530115624,
+   "tau2": 0.7299699677647753,
+   "p_lrt_tau2_halved": 0.009104102708097313
+  },
+  "estimate_agrees": true,
+  "interval_agrees": true
+ },
+ "homogeneity_of_oe_ratio": {
+  "savr_arms": {
+   "k": 7,
+   "chi2": 6.833774201184162,
+   "df": 6,
+   "p": 0.3364937345406221
+  },
+  "tavi_arms": {
+   "k": 7,
+   "chi2": 10.679768128046877,
+   "df": 6,
+   "p": 0.09879231353973607
+  },
+  "method": "Pearson chi-square of observed against expected deaths under a common O/E ratio"
+ },
+ "indirect_rr_ravr_vs_conventional_savr": {
+  "rr": 0.06479707793246217,
+  "lo": 0.014716238428101271,
+  "hi": 0.2853080513134428,
+  "method": "Bucher: product of the two risk ratios, variances added on the logarithmic scale"
+ },
+ "first50_vs_next162_two_sided_p": {
+  "with_lower_bound_of_events": 0.03557371006588331,
+  "with_upper_bound_of_events": 0.0004918804078428372,
+  "method": "twice the one-sided exact conditional P value"
+ },
+ "robotic_oe_in_sensitivity_analyses": {
+  "min": 0.3921568627450981,
+  "max": 0.700770847932726,
+  "every_interval_includes_1": true,
+  "n": 7
+ }
+}

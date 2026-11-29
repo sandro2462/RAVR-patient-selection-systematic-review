@@ -1,0 +1,204 @@
+{
+ "written_from": [
+  "census/reference_check.csv",
+  "census/citation_tracking.csv",
+  "census/citation_tracking_log.json",
+  "census/awaiting_full_text.csv",
+  "search/clinicaltrials_registrations.json",
+  "search/search_log.json",
+  "screening/other_methods_screening_2026-11-22.csv",
+  "logs/decision_log.md (entries 33, 35, 45)",
+  "phaseE/centres_long.csv"
+ ],
+ "written_on": "2026-11-22",
+ "records_identified": [
+  {
+   "source": "Reference lists",
+   "n": 47,
+   "record_ids": [
+    "R0489",
+    "R0349",
+    "R0483",
+    "R0554",
+    "R0555",
+    "R0292",
+    "R0235",
+    "R0423",
+    "R0433",
+    "R0542",
+    "R0546",
+    "R0513",
+    "R0548",
+    "R0288",
+    "R0407",
+    "R0265",
+    "R0380",
+    "R0522",
+    "R0352",
+    "R0371",
+    "R0381",
+    "R0439",
+    "R0530",
+    "R0538",
+    "R0393",
+    "R0432",
+    "R0389",
+    "R0032",
+    "R0437",
+    "R0087",
+    "R0192",
+    "R0037",
+    "R0119",
+    "R0422",
+    "R0495",
+    "R0395",
+    "R0408",
+    "R0315",
+    "C0001",
+    "C0002",
+    "C0003",
+    "ref:Tan 2023",
+    "ref:Shen 2024",
+    "ref:Lin 2023",
+    "ref:Cresce 2020",
+    "ref:Ito 2023",
+    "ref:Song 2021"
+   ]
+  },
+  {
+   "source": "Citation tracking",
+   "n": 2,
+   "record_ids": [
+    "C0004",
+    "C0005"
+   ]
+  },
+  {
+   "source": "Meeting abstracts",
+   "n": 1,
+   "record_ids": [
+    "Danesh 2025 (ECTSS 2025, CQ35)"
+   ]
+  },
+  {
+   "source": "Trial registrations",
+   "n": 4,
+   "record_ids": [
+    "NCT07392359",
+    "NCT07273669",
+    "NCT07664163",
+    "NCT07152574"
+   ]
+  }
+ ],
+ "records_excluded_before_retrieval": [
+  {
+   "reason": "Already identified in the databases",
+   "n": 38,
+   "record_ids": [
+    "R0489",
+    "R0349",
+    "R0483",
+    "R0554",
+    "R0555",
+    "R0292",
+    "R0235",
+    "R0423",
+    "R0433",
+    "R0542",
+    "R0546",
+    "R0513",
+    "R0548",
+    "R0288",
+    "R0407",
+    "R0265",
+    "R0380",
+    "R0522",
+    "R0352",
+    "R0371",
+    "R0381",
+    "R0439",
+    "R0530",
+    "R0538",
+    "R0393",
+    "R0432",
+    "R0389",
+    "R0032",
+    "R0437",
+    "R0087",
+    "R0192",
+    "R0037",
+    "R0119",
+    "R0422",
+    "R0495",
+    "R0395",
+    "R0408",
+    "R0315"
+   ],
+   "documented_in": "census/reference_check.csv (in_our_search = yes, matched_rid)"
+  },
+  {
+   "reason": "Not robotic",
+   "n": 6,
+   "record_ids": [
+    "ref:Tan 2023",
+    "ref:Shen 2024",
+    "ref:Lin 2023",
+    "ref:Cresce 2020",
+    "ref:Ito 2023",
+    "ref:Song 2021"
+   ],
+   "documented_in": "census/reference_check.csv (note NON-ROBOTIC)"
+  },
+  {
+   "reason": "Transcatheter implantation only",
+   "n": 4,
+   "record_ids": [
+    "C0005",
+    "NCT07392359",
+    "NCT07664163",
+    "NCT07152574"
+   ],
+   "documented_in": "screening/other_methods_screening_2026-11-22.csv"
+  },
+  {
+   "reason": "Not aortic valve replacement",
+   "n": 1,
+   "record_ids": [
+    "NCT07273669"
+   ],
+   "documented_in": "screening/other_methods_screening_2026-11-22.csv"
+  }
+ ],
+ "reports_sought": 5,
+ "reports_sought_record_ids": [
+  "C0001",
+  "C0002",
+  "C0003",
+  "C0004",
+  "Danesh 2025 (ECTSS 2025, CQ35)"
+ ],
+ "reports_not_retrieved": 4,
+ "reports_not_retrieved_record_ids": [
+  "C0001",
+  "C0002",
+  "C0003",
+  "C0004"
+ ],
+ "reports_not_retrieved_documented_in": "census/awaiting_full_text.csv",
+ "reports_assessed": 1,
+ "reports_assessed_record_ids": [
+  "Danesh 2025 (ECTSS 2025, CQ35)"
+ ],
+ "reports_excluded": [],
+ "publications_included": 1,
+ "publications_included_record_ids": [
+  "Danesh 2025 (ECTSS 2025, CQ35)"
+ ],
+ "notes": [
+  "Reference lists: the 47 entries of census/reference_check.csv (two systematic reviews and seven primary reports); identifiers are the matched record of the search (R....), the candidate number of census/awaiting_full_text.csv (C....) or, for the six entries without either, author and year as in reference_check.csv.",
+  "Citation tracking: only the two works recorded in census/citation_tracking.csv have an identifier. census/citation_tracking_log.json counts 310 citing works of ten seeds, 306 examined; the others were not recorded one by one and are not counted here.",
+  "C0005 (Chen 2025) and the four registrations had no documented outcome: screened on 2026-11-22 with the Phase A procedure (two independent screeners), decisions in screening/other_methods_screening_2026-11-22.csv.",
+  "Danesh 2025: meeting abstract supplied by the PI; its text is not in the project (decision log, entry 35). It is counted as sought, assessed and included on the PI's instruction; the assessment was not made on a document held in the project."
+ ]
+}

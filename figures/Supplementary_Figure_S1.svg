@@ -1,0 +1,538 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="496.062992pt" height="806.751492pt" viewBox="0 0 496.062992 806.751492" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-24T16:20:51.185089</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 806.751492 
+L 496.062992 806.751492 
+L 496.062992 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 19.84252 140.031496 
+L 144.566929 140.031496 
+L 144.566929 26.929134 
+L 19.84252 26.929134 
+z
+" clip-path="url(#p0c5491d233)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 155.905512 99.779528 
+L 263.622047 99.779528 
+L 263.622047 67.181102 
+L 155.905512 67.181102 
+z
+" clip-path="url(#p0c5491d233)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 277.795276 170.220472 
+L 394.015748 170.220472 
+L 394.015748 26.929134 
+L 277.795276 26.929134 
+z
+" clip-path="url(#p0c5491d233)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 405.354331 170.220472 
+L 490.393701 170.220472 
+L 490.393701 26.929134 
+L 405.354331 26.929134 
+z
+" clip-path="url(#p0c5491d233)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 19.84252 238.393701 
+L 144.566929 238.393701 
+L 144.566929 165.543307 
+L 19.84252 165.543307 
+z
+" clip-path="url(#p0c5491d233)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 155.905512 238.393701 
+L 263.622047 238.393701 
+L 263.622047 165.543307 
+L 155.905512 165.543307 
+z
+" clip-path="url(#p0c5491d233)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 19.84252 337.606299 
+L 144.566929 337.606299 
+L 144.566929 263.905512 
+L 19.84252 263.905512 
+z
+" clip-path="url(#p0c5491d233)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 155.905512 296.503937 
+L 263.622047 296.503937 
+L 263.622047 263.905512 
+L 155.905512 263.905512 
+z
+" clip-path="url(#p0c5491d233)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 155.905512 337.606299 
+L 263.622047 337.606299 
+L 263.622047 305.007874 
+L 155.905512 305.007874 
+z
+" clip-path="url(#p0c5491d233)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 277.795276 296.503937 
+L 394.015748 296.503937 
+L 394.015748 263.905512 
+L 277.795276 263.905512 
+z
+" clip-path="url(#p0c5491d233)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 405.354331 296.503937 
+L 490.393701 296.503937 
+L 490.393701 263.905512 
+L 405.354331 263.905512 
+z
+" clip-path="url(#p0c5491d233)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 19.84252 477.070866 
+L 144.566929 477.070866 
+L 144.566929 363.11811 
+L 19.84252 363.11811 
+z
+" clip-path="url(#p0c5491d233)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 155.905512 446.031496 
+L 263.622047 446.031496 
+L 263.622047 363.11811 
+L 155.905512 363.11811 
+z
+" clip-path="url(#p0c5491d233)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 155.905512 477.070866 
+L 263.622047 477.070866 
+L 263.622047 454.535433 
+L 155.905512 454.535433 
+z
+" clip-path="url(#p0c5491d233)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 277.795276 385.653543 
+L 394.015748 385.653543 
+L 394.015748 363.11811 
+L 277.795276 363.11811 
+z
+" clip-path="url(#p0c5491d233)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 19.84252 535.181102 
+L 144.566929 535.181102 
+L 144.566929 502.582677 
+L 19.84252 502.582677 
+z
+" clip-path="url(#p0c5491d233)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 155.905512 699.034956 
+L 325.984252 699.034956 
+L 325.984252 502.582677 
+L 155.905512 502.582677 
+z
+" clip-path="url(#p0c5491d233)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 19.84252 730.074326 
+L 144.566929 730.074326 
+L 144.566929 707.538893 
+L 19.84252 707.538893 
+z
+" clip-path="url(#p0c5491d233)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 19.84252 798.247555 
+L 394.015748 798.247555 
+L 394.015748 755.586137 
+L 19.84252 755.586137 
+z
+" clip-path="url(#p0c5491d233)" style="fill: #ffffff; stroke: #17365d; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 263.622047 280.204724 
+L 270.708661 280.204724 
+L 270.708661 496.913386 
+" clip-path="url(#p0c5491d233)" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 335.905512 385.653543 
+L 335.905512 718.80661 
+" clip-path="url(#p0c5491d233)" style="fill: none; stroke: #000000; stroke-width: 0.6"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 14.740157 140.031496 
+L 14.740157 26.929134 
+" clip-path="url(#p0c5491d233)" style="fill: none; stroke: #777777; stroke-width: 0.6"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 14.740157 477.070866 
+L 14.740157 165.543307 
+" clip-path="url(#p0c5491d233)" style="fill: none; stroke: #777777; stroke-width: 0.6"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 14.740157 798.247555 
+L 14.740157 502.582677 
+" clip-path="url(#p0c5491d233)" style="fill: none; stroke: #777777; stroke-width: 0.6"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial'; text-anchor: middle" x="141.732283" y="14.328156" transform="rotate(-0 141.732283 14.328156)">Identification of studies via databases</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial'; text-anchor: middle" x="384.094488" y="14.328156" transform="rotate(-0 384.094488 14.328156)">Identification of studies via other methods</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(26.07874 43.31887)">Records identified (n = 3326)</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(26.07874 53.45801)">   PubMed: 232</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(26.07874 62.842776)">   Embase: 434</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(26.07874 72.266292)">   Cochrane CENTRAL: 14</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(26.07874 80.904807)">   Scopus: 591</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(26.07874 91.035823)">   Web of Science: 289</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(26.07874 99.627463)">   Google Scholar: 273</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(26.07874 109.059104)">   Europe PMC: 197</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(26.07874 118.399495)">   OpenAlex (5 queries): 1122</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(26.07874 127.78176)">   Crossref (title rule): 174</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(162.141732 80.856057)">Duplicate records removed</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(162.141732 90.242698)">(n = 2049)</text>
+   </g>
+   <g id="patch_21">
+    <path d="M 144.566929 83.480315 
+Q 150.23622 83.480315 155.234691 83.480315 
+" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linecap: round"/>
+    <path d="M 152.434691 82.080315 
+L 155.234691 83.480315 
+L 152.434691 84.880315 
+z
+" style="stroke: #000000; stroke-width: 0.6; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(284.031496 81.875272)">Records identified (n = 54)</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(284.031496 91.260038)">   Reference lists (n = 47)</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(284.031496 100.644803)">   Citation tracking (n = 2)</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(284.031496 110.029569)">   Meeting abstracts (n = 1)</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(284.031496 119.414334)">   Trial registrations (n = 4)</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(411.590551 45.082459)">Records excluded</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(411.590551 54.515975)">before retrieval</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(411.590551 63.105741)">(n = 49)</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(411.590551 72.490506)">   Already identified</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(411.590551 82.621522)">   in the databases</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(411.590551 91.260038)">   (n = 38)</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(411.590551 100.644803)">   Not robotic (n = 6)</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(411.590551 110.775819)">   Transcatheter</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(411.590551 119.365584)">   implantation only</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(411.590551 128.7991)">   (n = 4)</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(411.590551 138.930116)">   Not aortic valve</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(411.590551 147.566756)">   replacement</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(411.590551 156.953397)">   (n = 1)</text>
+   </g>
+   <g id="patch_22">
+    <path d="M 394.015748 98.574803 
+Q 399.685039 98.574803 404.68351 98.574803 
+" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linecap: round"/>
+    <path d="M 401.88351 97.174803 
+L 404.68351 98.574803 
+L 401.88351 99.974803 
+z
+" style="stroke: #000000; stroke-width: 0.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 82.204724 140.031496 
+Q 82.204724 152.787402 82.204724 164.872487 
+" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linecap: round"/>
+    <path d="M 83.604724 162.072487 
+L 82.204724 164.872487 
+L 80.804724 162.072487 
+z
+" style="stroke: #000000; stroke-width: 0.6; stroke-linecap: round"/>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle" x="82.204724" y="204.038504" transform="rotate(-0 82.204724 204.038504)">Records screened (n = 1277)</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(162.141732 181.32284)">Records excluded on title</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(162.141732 189.961355)">and abstract (n = 1164)</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(162.141732 199.346121)">   of which systematic</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(162.141732 208.729012)">   reviews kept to check</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(162.141732 218.910652)">   their reference lists</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(162.141732 227.500418)">   (n = 4)</text>
+   </g>
+   <g id="patch_24">
+    <path d="M 144.566929 201.968504 
+Q 150.23622 201.968504 155.234691 201.968504 
+" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linecap: round"/>
+    <path d="M 152.434691 200.568504 
+L 155.234691 201.968504 
+L 152.434691 203.368504 
+z
+" style="stroke: #000000; stroke-width: 0.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 82.204724 238.393701 
+Q 82.204724 251.149606 82.204724 263.234691 
+" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linecap: round"/>
+    <path d="M 83.604724 260.434691 
+L 82.204724 263.234691 
+L 80.804724 260.434691 
+z
+" style="stroke: #000000; stroke-width: 0.6; stroke-linecap: round"/>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(33.964099 298.133523)">Reports sought for retrieval</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(66.381599 307.518288)">(n = 113)</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(162.141732 278.377342)">Not retrieved in the first</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(162.141732 286.967107)">search (n = 58)</text>
+   </g>
+   <g id="patch_26">
+    <path d="M 144.566929 280.204724 
+Q 150.23622 280.204724 155.234691 280.204724 
+" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linecap: round"/>
+    <path d="M 152.434691 278.804724 
+L 155.234691 280.204724 
+L 152.434691 281.604724 
+z
+" style="stroke: #000000; stroke-width: 0.6; stroke-linecap: round"/>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(162.141732 318.731579)">Duplicate reports of an</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(162.141732 328.069469)">included study (n = 4)</text>
+   </g>
+   <g id="patch_27">
+    <path d="M 144.566929 321.307087 
+Q 150.23622 321.307087 155.234691 321.307087 
+" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linecap: round"/>
+    <path d="M 152.434691 319.907087 
+L 155.234691 321.307087 
+L 152.434691 322.707087 
+z
+" style="stroke: #000000; stroke-width: 0.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_28">
+    <path d="M 335.905512 170.220472 
+Q 335.905512 217.062992 335.905512 263.234691 
+" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linecap: round"/>
+    <path d="M 337.305512 260.434691 
+L 335.905512 263.234691 
+L 334.505512 260.434691 
+z
+" style="stroke: #000000; stroke-width: 0.6; stroke-linecap: round"/>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(287.664887 277.582342)">Reports sought for retrieval</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(324.234262 286.967107)">(n = 5)</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(411.590551 277.580467)">Reports not</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(411.590551 286.967107)">retrieved (n = 4)</text>
+   </g>
+   <g id="patch_29">
+    <path d="M 394.015748 280.204724 
+Q 399.685039 280.204724 404.68351 280.204724 
+" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linecap: round"/>
+    <path d="M 401.88351 278.804724 
+L 404.68351 280.204724 
+L 401.88351 281.604724 
+z
+" style="stroke: #000000; stroke-width: 0.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_30">
+    <path d="M 82.204724 337.606299 
+Q 82.204724 350.362205 82.204724 362.44729 
+" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linecap: round"/>
+    <path d="M 83.604724 359.64729 
+L 82.204724 362.44729 
+L 80.804724 359.64729 
+z
+" style="stroke: #000000; stroke-width: 0.6; stroke-linecap: round"/>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(30.848474 417.51898)">Reports assessed on full text</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(68.309099 426.856871)">(n = 51)</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(162.141732 378.490506)">Reports excluded (n = 21)</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(162.141732 388.621522)">   Not aortic valve</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(162.141732 397.260038)">   replacement (n = 6)</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(162.141732 406.644803)">   Not robotic (n = 11)</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(162.141732 415.980819)">   No original patients</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(162.141732 425.414334)">   (n = 3)</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(162.141732 434.8016)">   Other (n = 1)</text>
+   </g>
+   <g id="patch_31">
+    <path d="M 144.566929 404.574803 
+Q 150.23622 404.574803 155.234691 404.574803 
+" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linecap: round"/>
+    <path d="M 152.434691 403.174803 
+L 155.234691 404.574803 
+L 152.434691 405.974803 
+z
+" style="stroke: #000000; stroke-width: 0.6; stroke-linecap: round"/>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start" x="162.141732" y="467.87315" transform="rotate(-0 162.141732 467.87315)">Eligibility unclear (n = 4)</text>
+   </g>
+   <g id="patch_32">
+    <path d="M 144.566929 465.80315 
+Q 150.23622 465.80315 155.234691 465.80315 
+" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linecap: round"/>
+    <path d="M 152.434691 464.40315 
+L 155.234691 465.80315 
+L 152.434691 467.20315 
+z
+" style="stroke: #000000; stroke-width: 0.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_33">
+    <path d="M 335.905512 296.503937 
+Q 335.905512 329.811024 335.905512 362.44729 
+" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linecap: round"/>
+    <path d="M 337.305512 359.64729 
+L 335.905512 362.44729 
+L 334.505512 359.64729 
+z
+" style="stroke: #000000; stroke-width: 0.6; stroke-linecap: round"/>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle" x="335.905512" y="376.455827" transform="rotate(-0 335.905512 376.455827)">Reports assessed (n = 1)</text>
+   </g>
+   <g id="patch_34">
+    <path d="M 82.204724 477.070866 
+Q 82.204724 489.826772 82.204724 501.911857 
+" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linecap: round"/>
+    <path d="M 83.604724 499.111857 
+L 82.204724 501.911857 
+L 80.804724 499.111857 
+z
+" style="stroke: #000000; stroke-width: 0.6; stroke-linecap: round"/>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(28.844724 517.054507)">Publications included from the</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(48.740349 525.644273)">databases (n = 26)</text>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial'" transform="translate(162.141732 515.58128)">Reports without full text, requested again</text>
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial'" transform="translate(162.141732 524.966046)">after the analyses</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(162.141732 540.020103)">Candidate reports without full text (n = 64):</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(162.141732 549.367994)">58 not retrieved, 2 systematic reviews, 4</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(162.141732 559.584634)">candidates from reference lists and citations</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(162.141732 568.1744)">Resolved (n = 60)</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(162.141732 577.559166)">   Reports of one patient each (n = 17;</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(162.141732 586.943931)">   Supplementary Table S13); one of them,</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(162.141732 596.291822)">   Darehzereshki 2025, was already among</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(162.141732 605.723462)">   the 27 publications</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(162.141732 615.098228)">   Not eligible after reading the full text</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(162.141732 624.482994)">   (n = 28; Supplementary Table S14)</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(162.141732 633.819009)">   Excluded by the authors on title and</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(162.141732 643.252525)">   abstract without full text (n = 14;</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(162.141732 652.637291)">   Supplementary Table S16)</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(162.141732 662.022056)">   Duplicate of an included report (n = 1;</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(162.141732 671.406822)">   Ehtesham 2025)</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(162.141732 680.791587)">Still without full text (n = 4; Supplementary</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(162.141732 690.176353)">Table S15)</text>
+   </g>
+   <g id="patch_35">
+    <path d="M 270.708661 488.409449 
+Q 270.708661 495.496063 270.708661 501.911857 
+" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linecap: round"/>
+    <path d="M 272.108661 499.111857 
+L 270.708661 501.911857 
+L 269.308661 499.111857 
+z
+" style="stroke: #000000; stroke-width: 0.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_36">
+    <path d="M 82.204724 535.181102 
+Q 82.204724 621.359998 82.204724 706.868073 
+" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linecap: round"/>
+    <path d="M 83.604724 704.068073 
+L 82.204724 706.868073 
+L 80.804724 704.068073 
+z
+" style="stroke: #000000; stroke-width: 0.6; stroke-linecap: round"/>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle" x="82.204724" y="720.87661" transform="rotate(-0 82.204724 720.87661)">Publications included (n = 27)</text>
+   </g>
+   <g id="patch_37">
+    <path d="M 335.905512 718.80661 
+Q 240.23622 718.80661 145.23775 718.80661 
+" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linecap: round"/>
+    <path d="M 148.03775 720.20661 
+L 145.23775 718.80661 
+L 148.03775 717.40661 
+z
+" style="stroke: #000000; stroke-width: 0.6; stroke-linecap: round"/>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start" x="155.905512" y="713.721285" transform="rotate(-0 155.905512 713.721285)">Publications included from other methods (n = 1)</text>
+   </g>
+   <g id="patch_38">
+    <path d="M 82.204724 730.074326 
+Q 82.204724 742.830232 82.204724 754.915317 
+" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linecap: round"/>
+    <path d="M 83.604724 752.115317 
+L 82.204724 754.915317 
+L 80.804724 752.115317 
+z
+" style="stroke: #000000; stroke-width: 0.6; stroke-linecap: round"/>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(26.07874 769.60208)">43 publications (27 of the first selection and 16 further reports of one patient each),</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(26.07874 778.986846)">1066 patients reported (1049 + 17), 367 to 425 unique patients (upper limit 408 + 17)</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(26.07874 789.127862)">Darehzereshki 2025 is in both lists and counts once.</text>
+   </g>
+   <g id="text_24">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial'" transform="translate(9.440391 108.366565) rotate(-90)">Identification</text>
+   </g>
+   <g id="text_25">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial'" transform="translate(9.440313 340.645837) rotate(-90)">Screening</text>
+   </g>
+   <g id="text_26">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial'" transform="translate(9.440391 666.858866) rotate(-90)">Included</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p0c5491d233">
+   <rect x="0" y="0" width="496.062992" height="806.751492"/>
+  </clipPath>
+ </defs>
+</svg>

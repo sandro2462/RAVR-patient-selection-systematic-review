@@ -1,0 +1,34 @@
+panel,label,group,statistic,value,note,n,lo,hi,events
+A,Robotic aortic valve replacement,RAVR,patients,50,,,,,
+A,"Concomitant procedures (coronary bypass, ascending aorta)",not robotic,patients,43,,,,,
+A,"Emergency, LVEF < 0.25, severe peripheral vascular disease or planned mechanical support",not robotic,patients,22,,,,,
+A,Planned aortic root surgery†,not robotic,patients,12,not among the exclusion criteria listed in the report,,,,
+A,Acute endocarditis†,not robotic,patients,11,not among the exclusion criteria listed in the report,,,,
+A,Reoperation,not robotic,patients,11,,,,,
+A,Failed TAVI,not robotic,patients,2,,,,,
+A,All surgical aortic valve replacements,total,patients,151,,,,,
+A,Share robotic,RAVR,proportion,0.33112582781456956,,,,,
+A,Patients with a reason not among the listed exclusion criteria,not robotic,patients,23,,,,,
+B,Aged under 75 years,RAVR,"proportion, lower bound",0.75,,300,,,
+B,Aged under 75 years,RAVR,"proportion, upper bound",1.0,,300,,,
+B,Aged under 70 years,RAVR,"proportion, lower bound",0.5,,300,,,
+B,Aged under 70 years,RAVR,"proportion, upper bound",0.75,,300,,,
+B,Aged under 70 years,RAVR,proportion by estimate,0.65,,300,,,
+B,Bicuspid or unicuspid valve,RAVR,proportion (95% CI),0.44666666666666666,,300,0.39143715496049114,0.503244761970127,134
+B,Aortic regurgitation grade 3+ or 4+,RAVR,proportion (95% CI),0.3933333333333333,,300,0.3397391051458938,0.44962472871534254,118
+B,Mechanical prosthesis,RAVR,proportion (95% CI),0.26666666666666666,,300,0.21980599244000376,0.31942739413145094,80
+B,Concomitant procedure,RAVR,proportion (95% CI),0.17,,300,0.13173009843992434,0.21661426256827604,51
+B,No severe aortic stenosis,RAVR,proportion (95% CI),0.14333333333333334,,300,0.1081847423238497,0.18750057714965976,43
+C,"RAVR, international consortium",RAVR,median (interquartile range),67,,300,59,72,
+C,"RAVR, Rochester",RAVR,median (interquartile range),66,,10,54,70,
+C,NOTION-2 (low risk),TAVI arm of a randomized trial,mean (plus or minus one standard deviation),71.1,,187,68.0,74.19999999999999,
+C,PARTNER 3 (low risk),TAVI arm of a randomized trial,mean (plus or minus one standard deviation),73.3,,496,67.5,79.1,
+C,Evolut Low Risk (low risk),TAVI arm of a randomized trial,mean (plus or minus one standard deviation),74.1,,725,68.3,79.89999999999999,
+C,DEDICATE (low risk),TAVI arm of a randomized trial,mean (plus or minus one standard deviation),74.3,,701,69.7,78.89999999999999,
+C,NOTION (low risk),TAVI arm of a randomized trial,mean (plus or minus one standard deviation),79.2,,142,74.3,84.10000000000001,
+C,SURTAVI (intermediate risk),TAVI arm of a randomized trial,mean (plus or minus one standard deviation),79.9,,864,73.7,86.10000000000001,
+C,PARTNER 2A (intermediate risk),TAVI arm of a randomized trial,mean (plus or minus one standard deviation),81.5,,1011,74.8,88.2,
+C,CoreValve US High Risk (high risk),TAVI arm of a randomized trial,mean (plus or minus one standard deviation),83.1,,390,76.0,90.19999999999999,
+C,PARTNER 1A (high risk),TAVI arm of a randomized trial,mean (plus or minus one standard deviation),83.6,,348,76.8,90.39999999999999,
+C,"Age from which TAVI is recommended, 2025 ESC/EACTS guidelines (dashed line)",guidelines,years,70,,,,,
+C,"Age from which TAVI is recommended, 2021 ESC/EACTS guidelines (dotted line)",guidelines,years,75,,,,,

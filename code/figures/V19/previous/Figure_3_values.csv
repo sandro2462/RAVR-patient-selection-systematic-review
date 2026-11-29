@@ -1,0 +1,21 @@
+panel,label,group,statistic,value,n,trials,lo,hi,events,expected_deaths,risk
+A,"Low risk, TAVI arms",TAVI,"randomized, mortality at 1 year",0.022801865837405597,2251,PARTNER 3; Evolut Low Risk; NOTION-2; DEDICATE; NOTION,,,,,
+A,"Intermediate risk, TAVI arms",TAVI,"randomized, mortality at 1 year",0.0964736,1875,SURTAVI; PARTNER 2A,,,,,
+A,"High risk, TAVI arms",TAVI,"randomized, mortality at 1 year",0.18834688346883469,738,CoreValve US High Risk; PARTNER 1A,,,,,
+A,"Low risk, SAVR arms",SAVR,"randomized, mortality at 1 year",0.039478723404255324,2162,PARTNER 3; Evolut Low Risk; NOTION-2; DEDICATE; NOTION,,,,,
+A,"Intermediate risk, SAVR arms",SAVR,"randomized, mortality at 1 year",0.09803412217941661,1817,SURTAVI; PARTNER 2A,,,,,
+A,"High risk, SAVR arms",SAVR,"randomized, mortality at 1 year",0.22033898305084745,708,CoreValve US High Risk; PARTNER 1A,,,,,
+A,RAVR group,RAVR,"observed, mortality at 1 year (95% CI)",0.013888888888888888,144,,0.0038171346628682636,0.04922251255952857,2,,
+A,TAVI group,TAVI,"observed, mortality at 1 year (95% CI)",0.125,144,,0.08055066143257408,0.18893706642470345,18,,
+A,"RAVR group, expected from randomized SAVR arms",RAVR,"expected, mortality at 1 year",0.06161734736581262,,,,,,8.872898020677017,
+A,"TAVI group, expected from randomized TAVI arms",TAVI,"expected, mortality at 1 year",0.05617685703835868,,,,,,8.08946741352365,
+B,Cardiac death,TAVI,"deaths at 1 year, observed",4,,,,,,,
+B,Cardiac death,TAVI,"deaths at 1 year, expected",5.31978006960881,,,,,,,
+B,Cardiac death,TAVI,observed/expected (95% CI),0.7519107834648021,,,0.2048703817386323,1.9251902412117592,,,
+B,Not attributed to cardiac causes,TAVI,"deaths at 1 year, observed",14,,,,,,,
+B,Not attributed to cardiac causes,TAVI,"deaths at 1 year, expected",2.7696873439148395,,,,,,,
+B,Not attributed to cardiac causes,TAVI,observed/expected (95% CI),5.0547221623259375,,,2.76346364260815,8.480964890655839,,,
+C,TAVI group of the comparison,TAVI group,mortality not attributed to cardiac causes at 1 year (95% CI),0.09722222222222222,144,,0.058799052664080885,0.1565766550344765,14,,
+C,"PARTNER 3, TAVI arm",TAVI arm of a randomized trial,mortality not attributed to cardiac causes at 1 year (95% CI),0.0020161290322580645,496,,0.0003559849786538881,0.011330638284802946,1,,low
+C,"PARTNER 2A, TAVI arm",TAVI arm of a randomized trial,mortality not attributed to cardiac causes at 1 year (95% CI),0.05242334322453017,1011,,0.04030072261154259,0.0679343695459422,53,,intermediate
+C,"PARTNER 1A, TAVI arm",TAVI arm of a randomized trial,mortality not attributed to cardiac causes at 1 year (95% CI),0.10632183908045977,348,,0.07812560863443524,0.14311454618303263,37,,high

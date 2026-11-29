@@ -1,0 +1,37 @@
+domain,variable_as_printed,records
+cardiac_status,Concomitant atrial septal defect,1
+cardiac_status,Etiology: degenerative,1
+cardiac_status,Etiology: rheumatic,1
+cardiac_status,Left ventricular outflow tract obstruction,1
+cardiac_status,Patent foramen ovale,1
+cardiac_status,"Preoperative LVEF, %",1
+cardiac_status,Preoperative balloon valvuloplasty for clinical stabilization,1
+cardiac_status,Right ventricular dysfunction,1
+cardiac_status,Symptoms,2
+comorbidity,Comorbidities (case 1),1
+comorbidity,Comorbidities (case 2),1
+comorbidity,Comorbidity,1
+comorbidity,Family history of early CAD,1
+comorbidity,Hypercoagulable state and venous thromboembolism,1
+comorbidity,Hypercoagulable state with venous thromboembolism,1
+comorbidity,Left atrial thrombus,1
+comorbidity,Mechanical fall resulting in a subdural hematoma that required craniotomy,1
+comorbidity,Nonsustained ventricular tachycardia,1
+comorbidity,Protein C/S deficiency on Coumadin,1
+comorbidity,Radiation valvulopathy and aortopathy from previous Hodgkin disease,1
+comorbidity,Radiation valvulopathy and aortopathy from prior Hodgkin's radiotherapy,1
+comorbidity,Rheumatoid arthritis,1
+comorbidity,Significant cardiopulmonary comorbidities,1
+comorbidity,Significant proximal stenosis of the left anterior descending artery (LAD),1
+comorbidity,Sjögren's syndrome,1
+comorbidity,Steroid-dependent severe rheumatic arthritis,2
+operative_risk,General condition ('very robust'),1
+operative_risk,Operative risk (qualitative),1
+other,Activity level (case 2),1
+other,"Body image score (40-200), Pre-Op",4
+other,Functional independence,1
+other,"HAD-anxiety, Pre-Op",4
+other,"HAD-depression, Pre-Op",4
+other,Preexisting mobility impairment,1
+other,Preoperative anticoagulation,3
+other,Preoperative beta blockers,3

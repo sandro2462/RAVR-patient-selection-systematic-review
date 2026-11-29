@@ -1,0 +1,5 @@
+CI, confidence interval
+RAVR, robotic aortic valve replacement
+SAVR, surgical aortic valve replacement
+STS, Society of Thoracic Surgeons
+TAVI, transcatheter aortic valve implantation

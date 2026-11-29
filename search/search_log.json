@@ -1,0 +1,87 @@
+{
+ "searched_at_utc": "2026-11-21T17:04:04+00:00",
+ "date_limit": "inception to 2026-11-21",
+ "sources": {
+  "PubMed": {
+   "query": "(robot*[tiab] OR \"da Vinci\"[tiab] OR \"Robotic Surgical Procedures\"[mh] OR \"totally endoscopic\"[tiab]) AND (\"aortic valve replacement\"[tiab] OR \"aortic valve replacements\"[tiab] OR \"aortic valve surgery\"[tiab] OR \"aortic valve procedure\"[tiab] OR \"aortic valve procedures\"[tiab] OR \"aortic valve implantation\"[tiab] OR RAVR[tiab] OR AVR[tiab] OR \"aortic valve prosthesis\"[tiab] OR \"aortic prosthesis\"[tiab] OR \"aortic stenosis\"[tiab] OR \"aortic valve\"[ti] OR \"Aortic Valve/surgery\"[mh] OR \"Aortic Valve Stenosis/surgery\"[mh]) AND (\"1990/01/01\"[dp] : \"2026/11/21\"[dp])",
+   "count": 232,
+   "retrieved": 232
+  },
+  "Europe PMC": {
+   "query": "(TITLE_ABS:(robot* OR \"da Vinci\" OR \"totally endoscopic\")) AND (TITLE_ABS:(\"aortic valve replacement\" OR \"aortic valve surgery\" OR \"aortic valve implantation\" OR \"aortic valve procedure\" OR RAVR OR \"aortic valve prosthesis\") OR TITLE:(\"aortic valve\")) AND (FIRST_PDATE:[1990-01-01 TO 2026-11-21])",
+   "count": 197,
+   "retrieved": 197
+  },
+  "OpenAlex": [
+   {
+    "query": "title_and_abstract.search:robotic aortic valve replacement (all words, stemmed)",
+    "count": 327,
+    "retrieved": 327,
+    "error": ""
+   },
+   {
+    "query": "title_and_abstract.search:robot-assisted aortic valve replacement (all words, stemmed)",
+    "count": 159,
+    "retrieved": 159,
+    "error": ""
+   },
+   {
+    "query": "title_and_abstract.search:robotically assisted aortic valve replacement (all words, stemmed)",
+    "count": 159,
+    "retrieved": 159,
+    "error": ""
+   },
+   {
+    "query": "title_and_abstract.search:robotic aortic valve surgery (all words, stemmed)",
+    "count": 423,
+    "retrieved": 423,
+    "error": ""
+   },
+   {
+    "query": "title_and_abstract.search:da Vinci aortic valve replacement (all words, stemmed)",
+    "count": 54,
+    "retrieved": 54,
+    "error": ""
+   }
+  ],
+  "Crossref": [
+   {
+    "query": "query.bibliographic=robotic aortic valve replacement",
+    "ranked_items_examined": 600,
+    "kept": 37,
+    "rule": "first 600 by relevance; kept if title contains (robot OR da vinci) AND aort"
+   },
+   {
+    "query": "query.bibliographic=robot-assisted aortic valve replacement",
+    "ranked_items_examined": 600,
+    "kept": 13,
+    "rule": "first 600 by relevance; kept if title contains (robot OR da vinci) AND aort"
+   },
+   {
+    "query": "query.bibliographic=robotic aortic valve surgery",
+    "ranked_items_examined": 600,
+    "kept": 67,
+    "rule": "first 600 by relevance; kept if title contains (robot OR da vinci) AND aort"
+   },
+   {
+    "query": "query.bibliographic=totally endoscopic robotic aortic valve",
+    "ranked_items_examined": 600,
+    "kept": 57,
+    "rule": "first 600 by relevance; kept if title contains (robot OR da vinci) AND aort"
+   }
+  ],
+  "ClinicalTrials.gov": {
+   "query": "(robotic OR robot-assisted) AND \"aortic valve\"",
+   "retrieved": 4
+  }
+ },
+ "not_searched": {
+  "Embase": "no institutional access",
+  "CENTRAL (Cochrane Library)": "no programmatic or institutional access",
+  "Scopus": "no institutional access",
+  "Web of Science": "no institutional access"
+ },
+ "records_before_deduplication": 1725,
+ "records_after_deduplication": 647,
+ "deduplication_rule": "same PMID, or same DOI, or same normalised title and year"
+}

@@ -1,0 +1,18 @@
+label,relative_reduction,value
+Patients required,0.2,18788
+Patients required,0.25,11834
+Patients required,0.3,8173
+Patients required,0.35,5907
+Patients required,0.4,4401
+Patients required,0.45,3452
+Patients required,0.5,2722
+Patients required,0.55,2224
+Patients required,0.6,1840
+Patients required,0.65,1443
+Patients required,0.7,1306
+"Unique patients published, lower count",,367
+"Unique patients published, upper count",,425
+Procedures stated to have been performed worldwide,,500
+Mortality expected with conventional surgery,,0.010039577388592463
+One-sided alpha,,0.025
+Power,,0.8

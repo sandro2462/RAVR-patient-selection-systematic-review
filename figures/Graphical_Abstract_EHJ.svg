@@ -1,0 +1,580 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="510.23622pt" height="311.811024pt" viewBox="0 0 510.23622 311.811024" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-25T12:39:24.151603</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 311.811024 
+L 510.23622 311.811024 
+L 510.23622 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 14.173228 277.795276 
+L 496.062992 277.795276 
+L 496.062992 308.976378 
+L 14.173228 308.976378 
+z
+" clip-path="url(#p54024d6454)" style="fill: #17365d"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 14.173228 24.944882 
+L 496.062992 24.944882 
+" clip-path="url(#p54024d6454)" style="fill: none; stroke: #17365d; stroke-width: 0.8"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 255.11811 31.181102 
+L 255.11811 272.125984 
+" clip-path="url(#p54024d6454)" style="fill: none; stroke: #bbbbbb; stroke-width: 0.4"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 14.173228 150.80315 
+L 496.062992 150.80315 
+" clip-path="url(#p54024d6454)" style="fill: none; stroke: #bbbbbb; stroke-width: 0.4"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 187.264691 67.748031 
+L 205.128297 67.748031 
+" clip-path="url(#p54024d6454)" style="fill: none; stroke: #17365d"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 179.004845 81.637795 
+L 196.561374 81.637795 
+" clip-path="url(#p54024d6454)" style="fill: none; stroke: #17365d"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 159.843019 95.527559 
+L 175.759624 95.527559 
+" clip-path="url(#p54024d6454)" style="fill: none; stroke: #17365d"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 145.771051 109.417323 
+L 159.333073 109.417323 
+" clip-path="url(#p54024d6454)" style="fill: none; stroke: #17365d"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 142.009187 123.307087 
+L 154.681552 123.307087 
+" clip-path="url(#p54024d6454)" style="fill: none; stroke: #17365d"/>
+   </g>
+   <g id="line2d_9">
+    <path d="M 124.724409 132.377953 
+L 212.598425 132.377953 
+" clip-path="url(#p54024d6454)" style="fill: none; stroke: #000000; stroke-width: 0.6"/>
+   </g>
+   <g id="line2d_10">
+    <path d="M 124.724409 132.377953 
+L 124.724409 134.929134 
+" clip-path="url(#p54024d6454)" style="fill: none; stroke: #000000; stroke-width: 0.6"/>
+   </g>
+   <g id="line2d_11">
+    <path d="M 156.678597 132.377953 
+L 156.678597 134.929134 
+" clip-path="url(#p54024d6454)" style="fill: none; stroke: #000000; stroke-width: 0.6"/>
+   </g>
+   <g id="line2d_12">
+    <path d="M 188.632785 132.377953 
+L 188.632785 134.929134 
+" clip-path="url(#p54024d6454)" style="fill: none; stroke: #000000; stroke-width: 0.6"/>
+   </g>
+   <g id="line2d_13">
+    <path d="M 419.996209 61.228346 
+L 419.996209 74.267717 
+" clip-path="url(#p54024d6454)" style="fill: none; stroke: #777777; stroke-width: 0.7"/>
+   </g>
+   <g id="line2d_14">
+    <path d="M 383.931179 67.748031 
+L 426.287622 67.748031 
+" clip-path="url(#p54024d6454)" style="fill: none; stroke: #17365d"/>
+   </g>
+   <g id="line2d_15">
+    <path d="M 419.996209 77.102362 
+L 419.996209 90.141732 
+" clip-path="url(#p54024d6454)" style="fill: none; stroke: #777777; stroke-width: 0.7"/>
+   </g>
+   <g id="line2d_16">
+    <path d="M 410.994734 83.622047 
+L 415.74114 83.622047 
+" clip-path="url(#p54024d6454)" style="fill: none; stroke: #d98b32"/>
+   </g>
+   <g id="line2d_17">
+    <path d="M 419.996209 92.976378 
+L 419.996209 106.015748 
+" clip-path="url(#p54024d6454)" style="fill: none; stroke: #777777; stroke-width: 0.7"/>
+   </g>
+   <g id="line2d_18">
+    <path d="M 407.977543 99.496063 
+L 413.222424 99.496063 
+" clip-path="url(#p54024d6454)" style="fill: none; stroke: #23867b"/>
+   </g>
+   <g id="line2d_19">
+    <path d="M 419.996209 107.716535 
+L 419.996209 109.984252 
+" clip-path="url(#p54024d6454)" style="fill: none; stroke: #777777; stroke-width: 0.7"/>
+   </g>
+   <g id="line2d_20">
+    <path d="M 379.84252 109.984252 
+L 433.700787 109.984252 
+" clip-path="url(#p54024d6454)" style="fill: none; stroke: #000000; stroke-width: 0.6"/>
+   </g>
+   <g id="line2d_21">
+    <path d="M 391.272738 109.984252 
+L 391.272738 112.535433 
+" clip-path="url(#p54024d6454)" style="fill: none; stroke: #000000; stroke-width: 0.6"/>
+   </g>
+   <g id="line2d_22">
+    <path d="M 419.996209 109.984252 
+L 419.996209 112.535433 
+" clip-path="url(#p54024d6454)" style="fill: none; stroke: #000000; stroke-width: 0.6"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Arial'; text-anchor: start; fill: #17365d" x="14.173228" y="11.976805" transform="rotate(-0 14.173228 11.976805)">Robotic aortic valve replacement: technique or patient selection?</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: end; fill: #777777" x="496.062992" y="15.462014" transform="rotate(-0 496.062992 15.462014)">43 publications, 1066 patients</text>
+   </g>
+   <g id="patch_3">
+    <path d="M 20.692913 31.464567 
+C 22.421954 31.464567 24.08041 32.151522 25.303027 33.374138 
+C 26.525643 34.596755 27.212598 36.255211 27.212598 37.984252 
+C 27.212598 39.713293 26.525643 41.371749 25.303027 42.594365 
+C 24.08041 43.816982 22.421954 44.503937 20.692913 44.503937 
+C 18.963873 44.503937 17.305416 43.816982 16.0828 42.594365 
+C 14.860183 41.371749 14.173228 39.713293 14.173228 37.984252 
+C 14.173228 36.255211 14.860183 34.596755 16.0828 33.374138 
+C 17.305416 32.151522 18.963873 31.464567 20.692913 31.464567 
+z
+" clip-path="url(#p54024d6454)" style="fill: #17365d"/>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="20.692913" y="40.338029" transform="rotate(-0 20.692913 40.338029)">1</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Arial'; text-anchor: start" x="31.181102" y="39.028305" transform="rotate(-0 31.181102 39.028305)">Who is selected</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #777777" x="14.173228" y="54.013195" transform="rotate(-0 14.173228 54.013195)">300 patients</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Arial'; text-anchor: end; fill: #17365d" x="246.614173" y="38.216643" transform="rotate(-0 246.614173 38.216643)">At least 50%</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: end" x="246.614173" y="54.013195" transform="rotate(-0 246.614173 54.013195)">younger than 70 years (TAVI from 70)</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start" x="14.173228" y="69.320282" transform="rotate(-0 14.173228 69.320282)">Bicuspid or unicuspid valve</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial'; text-anchor: end; fill: #17365d" x="246.614173" y="69.320282" transform="rotate(-0 246.614173 69.320282)">44.7%</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start" x="14.173228" y="83.210046" transform="rotate(-0 14.173228 83.210046)">Regurgitation grade 3+ or 4+</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial'; text-anchor: end; fill: #17365d" x="246.614173" y="83.210046" transform="rotate(-0 246.614173 83.210046)">39.3%</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start" x="14.173228" y="97.099809" transform="rotate(-0 14.173228 97.099809)">Mechanical prosthesis</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial'; text-anchor: end; fill: #17365d" x="246.614173" y="97.099809" transform="rotate(-0 246.614173 97.099809)">26.7%</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start" x="14.173228" y="110.989573" transform="rotate(-0 14.173228 110.989573)">Concomitant procedure</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial'; text-anchor: end; fill: #17365d" x="246.614173" y="110.989573" transform="rotate(-0 246.614173 110.989573)">17.0%</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start" x="14.173228" y="124.879337" transform="rotate(-0 14.173228 124.879337)">No severe stenosis</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial'; text-anchor: end; fill: #17365d" x="246.614173" y="124.879337" transform="rotate(-0 246.614173 124.879337)">14.3%</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle" x="124.724409" y="141.320282" transform="rotate(-0 124.724409 141.320282)">0</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle" x="156.678597" y="141.320282" transform="rotate(-0 156.678597 141.320282)">20</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle" x="188.632785" y="141.320282" transform="rotate(-0 188.632785 141.320282)">40</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: end" x="212.598425" y="141.320282" transform="rotate(-0 212.598425 141.320282)">%</text>
+   </g>
+   <g id="patch_4">
+    <path d="M 270.141732 31.464567 
+C 271.870773 31.464567 273.529229 32.151522 274.751846 33.374138 
+C 275.974462 34.596755 276.661417 36.255211 276.661417 37.984252 
+C 276.661417 39.713293 275.974462 41.371749 274.751846 42.594365 
+C 273.529229 43.816982 271.870773 44.503937 270.141732 44.503937 
+C 268.412692 44.503937 266.754235 43.816982 265.531619 42.594365 
+C 264.309002 41.371749 263.622047 39.713293 263.622047 37.984252 
+C 263.622047 36.255211 264.309002 34.596755 265.531619 33.374138 
+C 266.754235 32.151522 268.412692 31.464567 270.141732 31.464567 
+z
+" clip-path="url(#p54024d6454)" style="fill: #17365d"/>
+   </g>
+   <g id="text_22">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="270.141732" y="40.338029" transform="rotate(-0 270.141732 40.338029)">2</text>
+   </g>
+   <g id="text_23">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Arial'; text-anchor: start" x="280.629921" y="39.028305" transform="rotate(-0 280.629921 39.028305)">Operative mortality</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #777777" x="263.622047" y="54.013195" transform="rotate(-0 263.622047 54.013195)">Deaths observed vs expected</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start" x="263.622047" y="69.320282" transform="rotate(-0 263.622047 69.320282)">RAVR, 2 vs 4.4</text>
+   </g>
+   <g id="text_26">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial'; text-anchor: end; fill: #17365d" x="496.062992" y="69.320282" transform="rotate(-0 496.062992 69.320282)">0.46 (0.06-1.66)</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start" x="263.622047" y="85.194297" transform="rotate(-0 263.622047 85.194297)">SAVR arms, 111 vs 189</text>
+   </g>
+   <g id="text_28">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial'; text-anchor: end; fill: #d98b32" x="496.062992" y="85.194297" transform="rotate(-0 496.062992 85.194297)">0.59 (0.49-0.71)</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start" x="263.622047" y="101.068313" transform="rotate(-0 263.622047 101.068313)">TAVI arms, 92 vs 194</text>
+   </g>
+   <g id="text_30">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial'; text-anchor: end; fill: #23867b" x="496.062992" y="101.068313" transform="rotate(-0 496.062992 101.068313)">0.47 (0.38-0.58)</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle" x="391.272738" y="118.926581" transform="rotate(-0 391.272738 118.926581)">0.1</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle" x="419.996209" y="118.926581" transform="rotate(-0 419.996209 118.926581)">1</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle; fill: #777777" x="419.996209" y="132.816345" transform="rotate(-0 419.996209 132.816345)">as predicted</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start" x="263.622047" y="144.721857" transform="rotate(-0 263.622047 144.721857)">Ratio to SAVR arms</text>
+   </g>
+   <g id="text_35">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial'; text-anchor: end; fill: #17365d" x="496.062992" y="144.721857" transform="rotate(-0 496.062992 144.721857)">0.78 (0.09-2.87)</text>
+   </g>
+   <g id="patch_5">
+    <path d="M 20.692913 154.771654 
+C 22.421954 154.771654 24.08041 155.458609 25.303027 156.681225 
+C 26.525643 157.903841 27.212598 159.562298 27.212598 161.291339 
+C 27.212598 163.020379 26.525643 164.678836 25.303027 165.901452 
+C 24.08041 167.124068 22.421954 167.811024 20.692913 167.811024 
+C 18.963873 167.811024 17.305416 167.124068 16.0828 165.901452 
+C 14.860183 164.678836 14.173228 163.020379 14.173228 161.291339 
+C 14.173228 159.562298 14.860183 157.903841 16.0828 156.681225 
+C 17.305416 155.458609 18.963873 154.771654 20.692913 154.771654 
+z
+" clip-path="url(#p54024d6454)" style="fill: #17365d"/>
+   </g>
+   <g id="text_36">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="20.692913" y="163.645116" transform="rotate(-0 20.692913 163.645116)">3</text>
+   </g>
+   <g id="text_37">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Arial'; text-anchor: start" x="31.181102" y="162.335392" transform="rotate(-0 31.181102 162.335392)">Too few patients to show a benefit</text>
+   </g>
+   <g id="text_38">
+    <text style="font-weight: 700; font-size: 18px; font-family: 'Arial'; text-anchor: start; fill: #17365d" x="14.173228" y="182.899768" transform="rotate(-0 14.173228 182.899768)">2722</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start" x="82.204724" y="180.154927" transform="rotate(-0 82.204724 180.154927)">patients are needed in a single series</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start" x="82.204724" y="190.926581" transform="rotate(-0 82.204724 190.926581)">to show a halving of operative mortality</text>
+   </g>
+   <g id="patch_6">
+    <path d="M 14.173228 204.377953 
+L 243.779528 204.377953 
+L 243.779528 215.716535 
+L 14.173228 215.716535 
+L 14.173228 204.377953 
+z
+" clip-path="url(#p54024d6454)" style="fill: none; stroke: #777777; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 14.173228 204.377953 
+L 45.130433 204.377953 
+L 45.130433 215.716535 
+L 14.173228 215.716535 
+z
+" clip-path="url(#p54024d6454)" style="fill: #17365d"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 45.130433 204.377953 
+L 50.022853 204.377953 
+L 50.022853 215.716535 
+L 45.130433 215.716535 
+z
+" clip-path="url(#p54024d6454)" style="fill: #7f93ae"/>
+   </g>
+   <g id="text_41">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #17365d" x="14.173228" y="224.3754" transform="rotate(-0 14.173228 224.3754)">Published: 367 to 425 unique patients</text>
+   </g>
+   <g id="text_42">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #777777" x="14.173228" y="234.580124" transform="rotate(-0 14.173228 234.580124)">13% to 16% of the number needed</text>
+   </g>
+   <g id="text_43">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start" x="14.173228" y="249.887211" transform="rotate(-0 14.173228 249.887211)">Expected operative mortality with</text>
+   </g>
+   <g id="text_44">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start" x="14.173228" y="260.091935" transform="rotate(-0 14.173228 260.091935)">conventional surgery: 1.0%</text>
+   </g>
+   <g id="patch_9">
+    <path d="M 270.141732 154.771654 
+C 271.870773 154.771654 273.529229 155.458609 274.751846 156.681225 
+C 275.974462 157.903841 276.661417 159.562298 276.661417 161.291339 
+C 276.661417 163.020379 275.974462 164.678836 274.751846 165.901452 
+C 273.529229 167.124068 271.870773 167.811024 270.141732 167.811024 
+C 268.412692 167.811024 266.754235 167.124068 265.531619 165.901452 
+C 264.309002 164.678836 263.622047 163.020379 263.622047 161.291339 
+C 263.622047 159.562298 264.309002 157.903841 265.531619 156.681225 
+C 266.754235 155.458609 268.412692 154.771654 270.141732 154.771654 
+z
+" clip-path="url(#p54024d6454)" style="fill: #17365d"/>
+   </g>
+   <g id="text_45">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="270.141732" y="163.645116" transform="rotate(-0 270.141732 163.645116)">4</text>
+   </g>
+   <g id="text_46">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Arial'; text-anchor: start" x="280.629921" y="162.335392" transform="rotate(-0 280.629921 162.335392)">TAVI comparison: not like for like</text>
+   </g>
+   <g id="text_47">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #777777" x="263.622047" y="177.320282" transform="rotate(-0 263.622047 177.320282)">144 matched pairs</text>
+   </g>
+   <g id="text_48">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial'; text-anchor: start" x="263.622047" y="193.194297" transform="rotate(-0 263.622047 193.194297)">RAVR</text>
+   </g>
+   <g id="patch_10">
+    <path d="M 289.133858 186.80315 
+L 295.433071 186.80315 
+L 295.433071 197.574803 
+L 289.133858 197.574803 
+z
+" clip-path="url(#p54024d6454)" style="fill: #17365d"/>
+   </g>
+   <g id="text_49">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #17365d" x="299.11811" y="193.194297" transform="rotate(-0 299.11811 193.194297)">1.4%</text>
+   </g>
+   <g id="text_50">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial'; text-anchor: start" x="263.622047" y="209.635242" transform="rotate(-0 263.622047 209.635242)">TAVI</text>
+   </g>
+   <g id="patch_11">
+    <path d="M 289.133858 203.244094 
+L 345.826772 203.244094 
+L 345.826772 214.015748 
+L 289.133858 214.015748 
+z
+" clip-path="url(#p54024d6454)" style="fill: #23867b"/>
+   </g>
+   <g id="text_51">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #23867b" x="349.511811" y="209.635242" transform="rotate(-0 349.511811 209.635242)">12.5%</text>
+   </g>
+   <g id="text_52">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial'; text-anchor: start" x="263.622047" y="228.343904" transform="rotate(-0 263.622047 228.343904)">Bicuspid valve:</text>
+   </g>
+   <g id="text_53">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial'; text-anchor: start" x="263.622047" y="238.548628" transform="rotate(-0 263.622047 238.548628)">46.5% RAVR, 13.9% TAVI</text>
+   </g>
+   <g id="text_54">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial'; text-anchor: start" x="378.425197" y="177.320282" transform="rotate(-0 378.425197 177.320282)">Causes of the 18 deaths</text>
+   </g>
+   <g id="text_55">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start" x="378.425197" y="192.627368" transform="rotate(-0 378.425197 192.627368)">Cardiac</text>
+   </g>
+   <g id="patch_12">
+    <path d="M 378.425197 197.291339 
+L 402.874016 197.291339 
+L 402.874016 205.228346 
+L 378.425197 205.228346 
+z
+" clip-path="url(#p54024d6454)" style="fill: #23867b"/>
+   </g>
+   <g id="text_56">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #23867b" x="406.559055" y="202.265164" transform="rotate(-0 406.559055 202.265164)">4</text>
+   </g>
+   <g id="patch_13">
+    <path d="M 378.425197 206.645669 
+L 410.940782 206.645669 
+L 410.940782 214.582677 
+L 378.425197 214.582677 
+L 378.425197 206.645669 
+z
+" clip-path="url(#p54024d6454)" style="fill: none; stroke: #777777; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_57">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #777777" x="414.625821" y="211.619494" transform="rotate(-0 414.625821 211.619494)">5.3</text>
+   </g>
+   <g id="text_58">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start" x="378.425197" y="229.477762" transform="rotate(-0 378.425197 229.477762)">Not attributed to cardiac causes</text>
+   </g>
+   <g id="patch_14">
+    <path d="M 378.425197 234.141732 
+L 463.996063 234.141732 
+L 463.996063 242.07874 
+L 378.425197 242.07874 
+z
+" clip-path="url(#p54024d6454)" style="fill: #23867b"/>
+   </g>
+   <g id="text_59">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #23867b" x="467.681102" y="239.115557" transform="rotate(-0 467.681102 239.115557)">14</text>
+   </g>
+   <g id="patch_15">
+    <path d="M 378.425197 243.496063 
+L 395.354093 243.496063 
+L 395.354093 251.433071 
+L 378.425197 251.433071 
+L 378.425197 243.496063 
+z
+" clip-path="url(#p54024d6454)" style="fill: none; stroke: #777777; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_60">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #777777" x="399.039132" y="248.469888" transform="rotate(-0 399.039132 248.469888)">2.8 (2.8 to 3.5)</text>
+   </g>
+   <g id="text_61">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #777777" x="378.425197" y="260.663396" transform="rotate(-0 378.425197 260.663396)">Filled: observed. Open: expected</text>
+   </g>
+   <g id="text_62">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #777777" x="378.425197" y="270.863589" transform="rotate(-0 378.425197 270.863589)">from the randomized TAVI arms.</text>
+   </g>
+   <g id="text_63">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="255.11811" y="290.483089" transform="rotate(-0 255.11811 290.483089)">Outcomes after RAVR are compatible with those of selected surgical patients;</text>
+   </g>
+   <g id="text_64">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="255.11811" y="301.538207" transform="rotate(-0 255.11811 301.538207)">the advantage over TAVI cannot be separated from differences between the patients.</text>
+   </g>
+   <g id="patch_16">
+    <path d="M 196.088762 64.771654 
+C 196.878106 64.771654 197.635228 65.085264 198.193379 65.643414 
+C 198.75153 66.201565 199.06514 66.958687 199.06514 67.748031 
+C 199.06514 68.537376 198.75153 69.294498 198.193379 69.852649 
+C 197.635228 70.410799 196.878106 70.724409 196.088762 70.724409 
+C 195.299417 70.724409 194.542296 70.410799 193.984145 69.852649 
+C 193.425994 69.294498 193.112384 68.537376 193.112384 67.748031 
+C 193.112384 66.958687 193.425994 66.201565 193.984145 65.643414 
+C 194.542296 65.085264 195.299417 64.771654 196.088762 64.771654 
+z
+" clip-path="url(#p54024d6454)" style="fill: #17365d"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 187.567645 78.661417 
+C 188.35699 78.661417 189.114111 78.975027 189.672262 79.533178 
+C 190.230413 80.091329 190.544023 80.848451 190.544023 81.637795 
+C 190.544023 82.42714 190.230413 83.184261 189.672262 83.742412 
+C 189.114111 84.300563 188.35699 84.614173 187.567645 84.614173 
+C 186.7783 84.614173 186.021179 84.300563 185.463028 83.742412 
+C 184.904877 83.184261 184.591267 82.42714 184.591267 81.637795 
+C 184.591267 80.848451 184.904877 80.091329 185.463028 79.533178 
+C 186.021179 78.975027 186.7783 78.661417 187.567645 78.661417 
+z
+" clip-path="url(#p54024d6454)" style="fill: #17365d"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 167.329993 92.551181 
+C 168.119338 92.551181 168.876459 92.864791 169.43461 93.422942 
+C 169.992761 93.981093 170.306371 94.738214 170.306371 95.527559 
+C 170.306371 96.316904 169.992761 97.074025 169.43461 97.632176 
+C 168.876459 98.190327 168.119338 98.503937 167.329993 98.503937 
+C 166.540648 98.503937 165.783527 98.190327 165.225376 97.632176 
+C 164.667225 97.074025 164.353615 96.316904 164.353615 95.527559 
+C 164.353615 94.738214 164.667225 93.981093 165.225376 93.422942 
+C 165.783527 92.864791 166.540648 92.551181 167.329993 92.551181 
+z
+" clip-path="url(#p54024d6454)" style="fill: #17365d"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 151.885469 106.440945 
+C 152.674814 106.440945 153.431935 106.754555 153.990086 107.312706 
+C 154.548237 107.870857 154.861847 108.627978 154.861847 109.417323 
+C 154.861847 110.206667 154.548237 110.963789 153.990086 111.52194 
+C 153.431935 112.080091 152.674814 112.393701 151.885469 112.393701 
+C 151.096124 112.393701 150.339003 112.080091 149.780852 111.52194 
+C 149.222701 110.963789 148.909091 110.206667 148.909091 109.417323 
+C 148.909091 108.627978 149.222701 107.870857 149.780852 107.312706 
+C 150.339003 106.754555 151.096124 106.440945 151.885469 106.440945 
+z
+" clip-path="url(#p54024d6454)" style="fill: #17365d"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 147.624911 120.330709 
+C 148.414255 120.330709 149.171377 120.644319 149.729528 121.20247 
+C 150.287679 121.760621 150.601288 122.517742 150.601288 123.307087 
+C 150.601288 124.096431 150.287679 124.853553 149.729528 125.411704 
+C 149.171377 125.969855 148.414255 126.283465 147.624911 126.283465 
+C 146.835566 126.283465 146.078444 125.969855 145.520293 125.411704 
+C 144.962143 124.853553 144.648533 124.096431 144.648533 123.307087 
+C 144.648533 122.517742 144.962143 121.760621 145.520293 121.20247 
+C 146.078444 120.644319 146.835566 120.330709 147.624911 120.330709 
+z
+" clip-path="url(#p54024d6454)" style="fill: #17365d"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 410.265983 64.771654 
+C 411.055328 64.771654 411.812449 65.085264 412.3706 65.643414 
+C 412.928751 66.201565 413.242361 66.958687 413.242361 67.748031 
+C 413.242361 68.537376 412.928751 69.294498 412.3706 69.852649 
+C 411.812449 70.410799 411.055328 70.724409 410.265983 70.724409 
+C 409.476639 70.724409 408.719517 70.410799 408.161366 69.852649 
+C 407.603215 69.294498 407.289605 68.537376 407.289605 67.748031 
+C 407.289605 66.958687 407.603215 66.201565 408.161366 65.643414 
+C 408.719517 65.085264 409.476639 64.771654 410.265983 64.771654 
+z
+" clip-path="url(#p54024d6454)" style="fill: #17365d"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 413.426189 80.645669 
+C 414.215534 80.645669 414.972655 80.959279 415.530806 81.51743 
+C 416.088957 82.075581 416.402567 82.832703 416.402567 83.622047 
+C 416.402567 84.411392 416.088957 85.168513 415.530806 85.726664 
+C 414.972655 86.284815 414.215534 86.598425 413.426189 86.598425 
+C 412.636845 86.598425 411.879723 86.284815 411.321572 85.726664 
+C 410.763421 85.168513 410.449811 84.411392 410.449811 83.622047 
+C 410.449811 82.832703 410.763421 82.075581 411.321572 81.51743 
+C 411.879723 80.959279 412.636845 80.645669 413.426189 80.645669 
+z
+" clip-path="url(#p54024d6454)" style="fill: #d98b32"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 410.671413 96.519685 
+C 411.460758 96.519685 412.217879 96.833295 412.77603 97.391446 
+C 413.334181 97.949597 413.647791 98.706718 413.647791 99.496063 
+C 413.647791 100.285408 413.334181 101.042529 412.77603 101.60068 
+C 412.217879 102.158831 411.460758 102.472441 410.671413 102.472441 
+C 409.882068 102.472441 409.124947 102.158831 408.566796 101.60068 
+C 408.008645 101.042529 407.695035 100.285408 407.695035 99.496063 
+C 407.695035 98.706718 408.008645 97.949597 408.566796 97.391446 
+C 409.124947 96.833295 409.882068 96.519685 410.671413 96.519685 
+z
+" clip-path="url(#p54024d6454)" style="fill: #23867b"/>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p54024d6454">
+   <rect x="0" y="0" width="510.23622" height="311.811024"/>
+  </clipPath>
+ </defs>
+</svg>

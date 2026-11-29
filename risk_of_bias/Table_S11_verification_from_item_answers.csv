@@ -1,0 +1,16 @@
+report,S11_yes,S11_not_yes_items,S11_internal_consistent(yes+list=10),A_yes_from_items,A_typed_yes_count,A_not_yes_items,S11_vs_A_items_identical,B_yes_from_items,B_typed_yes_count,B_not_yes_items,S11_vs_B_items_identical
+Badhwar 2021,8,"5, 6",yes,8,9,5 10,no,9,9,5,no
+Wei 2022,9,6,yes,9,10,6,yes,10,10,,no
+Pereda 2022,4,"1, 2, 4, 5, 7, 10",yes,4,7,1 2 4 5 7 8,no,7,7,1 5 10,no
+Darehzereshki 2023,5,"1, 2, 5, 6, 7",yes,5,10,1 2 5 6 7,yes,10,10,,no
+Badhwar 2024,9,5,yes,8,10,5 10,no,10,10,,no
+Wei 2025,9,5,yes,9,9,5,yes,9,9,5,yes
+Sandoval 2025,9,5,yes,9,10,5,yes,10,10,,no
+Khaliel 2025,8,"2, 5",yes,8,9,2 5,yes,9,9,5,no
+Kitahara 2025a,5,"1, 2, 4, 5, 6",yes,5,8,1 2 4 5 6,yes,8,8,1 5,no
+Folliguet 2005,5,"1, 2, 4, 5, 7",yes,5,8,1 2 4 5 7,yes,8,8,1 5,no
+Nagaoka 2020,7,"4, 5, 7",yes,7,7,4 5 7,yes,7,7,4 5 10,no
+Sun 2022,6,"2, 4, 5, 7",yes,6,8,2 4 5 7,yes,8,8,1 5,no
+Yoshikawa 2023,4,"1, 2, 4, 5, 7, 9",yes,4,9,1 2 4 5 7 9,yes,9,9,10,no
+Koprivanac 2026,5,"1, 2, 4, 5, 7",yes,5,9,1 2 4 5 7,yes,9,9,5,no
+Danesh 2025,5,"1, 2, 3, 5, 8",yes,5,4,1 2 5 8 10,no,4,4,1 2 3 5 8 10,no

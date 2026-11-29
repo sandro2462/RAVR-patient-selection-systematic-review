@@ -1,0 +1,1039 @@
+{
+ "version": "figure data 2 (addendum 1.2b)",
+ "date": "2026-11-22",
+ "reads": [
+  "faseD_risultati.json of version 1.2 (unchanged)",
+  "faseE_risultati.json and centres_long.csv of Phase E (unchanged)",
+  "faseD_addendum_v1_2a.json (unchanged)"
+ ],
+ "changes_from_version_1_2": [
+  "Figure 1A: reasons worded as in the text (Planned aortic root surgery, Acute endocarditis, Reoperation, Failed TAVI, coronary bypass); the two reasons not among the four listed exclusion criteria are flagged (12 + 11 = 23 patients)",
+  "Figure 1B: the row 'Aged under 70 years' has both bounds (50% to 75%, estimate 65%); new row 'Aged under 75 years' (at least 75%); the source line becomes the title of the panel",
+  "Figure 1C: second threshold at 75 years (2021 ESC/EACTS guidelines, in force during most of the enrolment); CoreValve US High Risk",
+  "Figure 2: block 'All randomized patients' removed; band on the 95% CI of all surgical arms (0.49 to 0.71); labels 'Robotic cohorts together', 'All surgical arms', 'All transcatheter arms', 'CoreValve US High Risk'; flag observed_is_a_count",
+  "Figure 3: nothing drawn changes; expectation from the three trials that report cardiac death added for the legend",
+  "Supplementary Figure S2: row of the random-effects model removed; age and concomitant procedures in one format, with the denominator; total of the consortium labelled as reference total",
+  "Supplementary Figure S3: the two reference marks are labelled with their numbers; 'stated' in place of 'claimed'"
+ ],
+ "Z_figure_data": {
+  "figure_1": {
+   "title": "Patients selected for robotic aortic valve replacement",
+   "panel_a_denominator": {
+    "centre": "Morgantown",
+    "period": "January 2020 to February 2021",
+    "ravr": 50,
+    "nonrobotic_savr": 101,
+    "share_robotic": 0.33112582781456956,
+    "reasons": [
+     {
+      "reason": "Concomitant procedures (coronary bypass, ascending aorta)",
+      "n": 43,
+      "share": 0.42574257425742573,
+      "reason_in_version_1_2": "Concomitant procedures (CABG, ascending aorta)",
+      "among_the_listed_exclusion_criteria": true
+     },
+     {
+      "reason": "Emergency, LVEF < 0.25, severe peripheral vascular disease or planned mechanical support",
+      "n": 22,
+      "share": 0.21782178217821782,
+      "reason_in_version_1_2": "Emergency, LVEF < 0.25, severe peripheral vascular disease or planned mechanical support",
+      "among_the_listed_exclusion_criteria": true
+     },
+     {
+      "reason": "Planned aortic root surgery",
+      "n": 12,
+      "share": 0.1188118811881188,
+      "reason_in_version_1_2": "Planned aortic root operation",
+      "among_the_listed_exclusion_criteria": false
+     },
+     {
+      "reason": "Acute endocarditis",
+      "n": 11,
+      "share": 0.10891089108910891,
+      "reason_in_version_1_2": "Acute bacterial endocarditis",
+      "among_the_listed_exclusion_criteria": false
+     },
+     {
+      "reason": "Reoperation",
+      "n": 11,
+      "share": 0.10891089108910891,
+      "reason_in_version_1_2": "Redo operation",
+      "among_the_listed_exclusion_criteria": true
+     },
+     {
+      "reason": "Failed TAVI",
+      "n": 2,
+      "share": 0.019801980198019802,
+      "reason_in_version_1_2": "Failed TAVR",
+      "among_the_listed_exclusion_criteria": true
+     }
+    ],
+    "listed_exclusion_criteria": 4,
+    "patients_with_a_reason_not_listed": 23,
+    "mark_of_a_reason_not_listed": "†",
+    "footnote": "†Not among the four exclusion criteria listed in the report"
+   },
+   "panel_b_profile": [
+    {
+     "label": "Bicuspid or unicuspid valve",
+     "x": 134,
+     "n": 300,
+     "p": 0.44666666666666666,
+     "lo": 0.39143715496049114,
+     "hi": 0.503244761970127
+    },
+    {
+     "label": "Aortic regurgitation grade 3+ or 4+",
+     "x": 118,
+     "n": 300,
+     "p": 0.3933333333333333,
+     "lo": 0.3397391051458938,
+     "hi": 0.44962472871534254
+    },
+    {
+     "label": "Mechanical prosthesis",
+     "x": 80,
+     "n": 300,
+     "p": 0.26666666666666666,
+     "lo": 0.21980599244000376,
+     "hi": 0.31942739413145094
+    },
+    {
+     "label": "Concomitant procedure",
+     "x": 51,
+     "n": 300,
+     "p": 0.17,
+     "lo": 0.13173009843992434,
+     "hi": 0.21661426256827604
+    },
+    {
+     "label": "No severe aortic stenosis",
+     "x": 43,
+     "n": 300,
+     "p": 0.14333333333333334,
+     "lo": 0.1081847423238497,
+     "hi": 0.18750057714965976
+    }
+   ],
+   "panel_c_age": [
+    {
+     "label": "RAVR, international consortium",
+     "group": "RAVR",
+     "n": 300,
+     "statistic": "median (interquartile range)",
+     "centre": 67,
+     "lo": 59,
+     "hi": 72
+    },
+    {
+     "label": "RAVR, Rochester",
+     "group": "RAVR",
+     "n": 10,
+     "statistic": "median (interquartile range)",
+     "centre": 66,
+     "lo": 54,
+     "hi": 70
+    },
+    {
+     "label": "NOTION-2",
+     "group": "TAVI arm of a randomized trial",
+     "risk": "low",
+     "n": 187,
+     "statistic": "mean (plus or minus one standard deviation)",
+     "centre": 71.1,
+     "lo": 68.0,
+     "hi": 74.19999999999999
+    },
+    {
+     "label": "PARTNER 3",
+     "group": "TAVI arm of a randomized trial",
+     "risk": "low",
+     "n": 496,
+     "statistic": "mean (plus or minus one standard deviation)",
+     "centre": 73.3,
+     "lo": 67.5,
+     "hi": 79.1
+    },
+    {
+     "label": "Evolut Low Risk",
+     "group": "TAVI arm of a randomized trial",
+     "risk": "low",
+     "n": 725,
+     "statistic": "mean (plus or minus one standard deviation)",
+     "centre": 74.1,
+     "lo": 68.3,
+     "hi": 79.89999999999999
+    },
+    {
+     "label": "DEDICATE",
+     "group": "TAVI arm of a randomized trial",
+     "risk": "low",
+     "n": 701,
+     "statistic": "mean (plus or minus one standard deviation)",
+     "centre": 74.3,
+     "lo": 69.7,
+     "hi": 78.89999999999999
+    },
+    {
+     "label": "NOTION",
+     "group": "TAVI arm of a randomized trial",
+     "risk": "low",
+     "n": 142,
+     "statistic": "mean (plus or minus one standard deviation)",
+     "centre": 79.2,
+     "lo": 74.3,
+     "hi": 84.10000000000001
+    },
+    {
+     "label": "SURTAVI",
+     "group": "TAVI arm of a randomized trial",
+     "risk": "intermediate",
+     "n": 864,
+     "statistic": "mean (plus or minus one standard deviation)",
+     "centre": 79.9,
+     "lo": 73.7,
+     "hi": 86.10000000000001
+    },
+    {
+     "label": "PARTNER 2A",
+     "group": "TAVI arm of a randomized trial",
+     "risk": "intermediate",
+     "n": 1011,
+     "statistic": "mean (plus or minus one standard deviation)",
+     "centre": 81.5,
+     "lo": 74.8,
+     "hi": 88.2
+    },
+    {
+     "label": "CoreValve US High Risk",
+     "group": "TAVI arm of a randomized trial",
+     "risk": "high",
+     "n": 390,
+     "statistic": "mean (plus or minus one standard deviation)",
+     "centre": 83.1,
+     "lo": 76.0,
+     "hi": 90.19999999999999
+    },
+    {
+     "label": "PARTNER 1A",
+     "group": "TAVI arm of a randomized trial",
+     "risk": "high",
+     "n": 348,
+     "statistic": "mean (plus or minus one standard deviation)",
+     "centre": 83.6,
+     "lo": 76.8,
+     "hi": 90.39999999999999
+    }
+   ],
+   "panel_b_age": [
+    {
+     "label": "Aged under 75 years",
+     "threshold_years": 75,
+     "at_least": 0.75,
+     "at_most": 1.0,
+     "estimate": null,
+     "n": 300,
+     "text": "at least 75%"
+    },
+    {
+     "label": "Aged under 70 years",
+     "threshold_years": 70,
+     "at_least": 0.5,
+     "at_most": 0.75,
+     "estimate": 0.65,
+     "n": 300,
+     "text": "50% to 75% (65% in an illustrative scenario)"
+    }
+   ],
+   "panel_b_age_method": "median 67, first quartile 59 and third quartile 72 years (Wei 2025, page 5): at least 50% of the patients are aged 67 or less and at least 25% are aged 72 or more, so that 50% to 75% are younger than 70; at least 75% are aged 72 or less, so that at least 75% are younger than 75. Estimate for 70 years by linear interpolation between the median and the third quartile.",
+   "panel_b_title": "International consortium, 300 patients (Wei 2025)",
+   "panel_c_guideline_ages": [
+    {
+     "age": 70,
+     "guideline": "2025 ESC/EACTS guidelines",
+     "line": "dashed",
+     "legend": "2025 ESC/EACTS guidelines: TAVI recommended from 70 years",
+     "reference": "Praz 2025"
+    },
+    {
+     "age": 75,
+     "guideline": "2021 ESC/EACTS guidelines",
+     "line": "dotted",
+     "legend": "2021 ESC/EACTS guidelines: TAVI recommended from 75 years",
+     "reference": "Vahanian 2022"
+    }
+   ]
+  },
+  "figure_2": {
+   "title": "Observed and expected operative mortality",
+   "x_axis": "Observed/expected operative mortality (expected from the STS predicted risk of mortality)",
+   "rows": [
+    {
+     "label": "International consortium (Badhwar 2024)",
+     "group": "RAVR",
+     "risk": null,
+     "n": 212,
+     "observed": 2,
+     "expected": 3.6039999999999996,
+     "oe": 0.5549389567147615,
+     "lo": 0.06720568217091148,
+     "hi": 2.0046303184583687,
+     "label_in_version_1_2": "International consortium (Badhwar 2024)",
+     "total": false,
+     "observed_is_a_count": true
+    },
+    {
+     "label": "Kitahara 2025a",
+     "group": "RAVR",
+     "risk": null,
+     "n": 33,
+     "observed": 0,
+     "expected": 0.7589999999999999,
+     "oe": 0.0,
+     "lo": 0.0,
+     "hi": 4.860183734010456,
+     "label_in_version_1_2": "Chicago (Kitahara 2025)",
+     "total": false,
+     "observed_is_a_count": true
+    },
+    {
+     "label": "Robotic cohorts together",
+     "group": "RAVR pooled",
+     "risk": null,
+     "n": 245,
+     "observed": 2,
+     "expected": 4.3629999999999995,
+     "oe": 0.4584001833600734,
+     "lo": 0.055514388848032316,
+     "hi": 1.655899075801962,
+     "label_in_version_1_2": "RAVR, both cohorts",
+     "total": true,
+     "observed_is_a_count": true
+    },
+    {
+     "label": "PARTNER 3",
+     "group": "SAVR arm",
+     "risk": "low",
+     "n": 454,
+     "observed": 5,
+     "expected": 8.626,
+     "oe": 0.5796429399489914,
+     "lo": 0.18820848482708333,
+     "hi": 1.3526932621519443,
+     "label_in_version_1_2": "PARTNER 3",
+     "total": false,
+     "observed_is_a_count": true
+    },
+    {
+     "label": "Evolut Low Risk",
+     "group": "SAVR arm",
+     "risk": "low",
+     "n": 678,
+     "observed": 8.814,
+     "expected": 12.882,
+     "oe": 0.6842105263157895,
+     "lo": 0.30979927291307957,
+     "hi": 1.3072716863598688,
+     "label_in_version_1_2": "Evolut Low Risk",
+     "total": false,
+     "observed_is_a_count": false
+    },
+    {
+     "label": "NOTION",
+     "group": "SAVR arm",
+     "risk": "low",
+     "n": 134,
+     "observed": 5,
+     "expected": 4.154,
+     "oe": 1.203659123736158,
+     "lo": 0.3908248411455033,
+     "hi": 2.8089388732120053,
+     "label_in_version_1_2": "NOTION",
+     "total": false,
+     "observed_is_a_count": true
+    },
+    {
+     "label": "SURTAVI",
+     "group": "SAVR arm",
+     "risk": "intermediate",
+     "n": 796,
+     "observed": 13.532,
+     "expected": 35.82,
+     "oe": 0.37777777777777777,
+     "lo": 0.20407932034209697,
+     "hi": 0.6393476325439768,
+     "label_in_version_1_2": "SURTAVI",
+     "total": false,
+     "observed_is_a_count": false
+    },
+    {
+     "label": "PARTNER 2A",
+     "group": "SAVR arm",
+     "risk": "intermediate",
+     "n": 1021,
+     "observed": 41,
+     "expected": 59.218,
+     "oe": 0.6923570535985679,
+     "lo": 0.4968473752652112,
+     "hi": 0.9392605215599128,
+     "label_in_version_1_2": "PARTNER 2A",
+     "total": false,
+     "observed_is_a_count": true
+    },
+    {
+     "label": "CoreValve US High Risk",
+     "group": "SAVR arm",
+     "risk": "high",
+     "n": 357,
+     "observed": 16,
+     "expected": 26.775,
+     "oe": 0.5975723622782446,
+     "lo": 0.34156423729753593,
+     "hi": 0.9704200783402779,
+     "label_in_version_1_2": "CoreValve High Risk",
+     "total": false,
+     "observed_is_a_count": true
+    },
+    {
+     "label": "PARTNER 1A",
+     "group": "SAVR arm",
+     "risk": "high",
+     "n": 351,
+     "observed": 22,
+     "expected": 41.067,
+     "oe": 0.5357099374193391,
+     "lo": 0.33572656566658415,
+     "hi": 0.8110712831988028,
+     "label_in_version_1_2": "PARTNER 1A",
+     "total": false,
+     "observed_is_a_count": true
+    },
+    {
+     "label": "All surgical arms",
+     "group": "SAVR pooled",
+     "risk": null,
+     "n": 3791,
+     "observed": 111.346,
+     "expected": 188.542,
+     "oe": 0.5905633757995566,
+     "lo": 0.48597737443452493,
+     "hi": 0.7109857428784665,
+     "label_in_version_1_2": "SAVR arms pooled",
+     "total": true,
+     "observed_is_a_count": false
+    },
+    {
+     "label": "PARTNER 3",
+     "group": "TAVI arm",
+     "risk": "low",
+     "n": 496,
+     "observed": 2,
+     "expected": 9.424,
+     "oe": 0.21222410865874364,
+     "lo": 0.025701324123935162,
+     "hi": 0.7666264503102674,
+     "label_in_version_1_2": "PARTNER 3",
+     "total": false,
+     "observed_is_a_count": true
+    },
+    {
+     "label": "Evolut Low Risk",
+     "group": "TAVI arm",
+     "risk": "low",
+     "n": 725,
+     "observed": 3.625,
+     "expected": 13.775,
+     "oe": 0.2631578947368421,
+     "lo": 0.06566695859370739,
+     "hi": 0.7038217774111118,
+     "label_in_version_1_2": "Evolut Low Risk",
+     "total": false,
+     "observed_is_a_count": false
+    },
+    {
+     "label": "NOTION",
+     "group": "TAVI arm",
+     "risk": "low",
+     "n": 142,
+     "observed": 3,
+     "expected": 4.118,
+     "oe": 0.7285089849441476,
+     "lo": 0.1502360667546385,
+     "hi": 2.1290124015887137,
+     "label_in_version_1_2": "NOTION",
+     "total": false,
+     "observed_is_a_count": true
+    },
+    {
+     "label": "SURTAVI",
+     "group": "TAVI arm",
+     "risk": "intermediate",
+     "n": 864,
+     "observed": 19.008000000000003,
+     "expected": 38.016000000000005,
+     "oe": 0.5,
+     "lo": 0.3010689263197455,
+     "hi": 0.7807400910371558,
+     "label_in_version_1_2": "SURTAVI",
+     "total": false,
+     "observed_is_a_count": false
+    },
+    {
+     "label": "PARTNER 2A",
+     "group": "TAVI arm",
+     "risk": "intermediate",
+     "n": 1011,
+     "observed": 39,
+     "expected": 58.638000000000005,
+     "oe": 0.6650977182032128,
+     "lo": 0.47294949502773753,
+     "hi": 0.9092104755590715,
+     "label_in_version_1_2": "PARTNER 2A",
+     "total": false,
+     "observed_is_a_count": true
+    },
+    {
+     "label": "CoreValve US High Risk",
+     "group": "TAVI arm",
+     "risk": "high",
+     "n": 390,
+     "observed": 13,
+     "expected": 28.47,
+     "oe": 0.4566210045662101,
+     "lo": 0.24313145384628737,
+     "hi": 0.7808358243118677,
+     "label_in_version_1_2": "CoreValve High Risk",
+     "total": false,
+     "observed_is_a_count": true
+    },
+    {
+     "label": "PARTNER 1A",
+     "group": "TAVI arm",
+     "risk": "high",
+     "n": 348,
+     "observed": 12,
+     "expected": 41.06400000000001,
+     "oe": 0.2922267679719462,
+     "lo": 0.15099783529909938,
+     "hi": 0.5104613541831521,
+     "label_in_version_1_2": "PARTNER 1A",
+     "total": false,
+     "observed_is_a_count": true
+    },
+    {
+     "label": "All transcatheter arms",
+     "group": "TAVI pooled",
+     "risk": null,
+     "n": 3976,
+     "observed": 91.63300000000001,
+     "expected": 193.505,
+     "oe": 0.47354331929407517,
+     "lo": 0.3815692170006416,
+     "hi": 0.5809951362230166,
+     "label_in_version_1_2": "TAVI arms pooled",
+     "total": true,
+     "observed_is_a_count": false
+    }
+   ],
+   "quotient_robotic_vs_savr_arms": {
+    "ratio": 0.77620828203146,
+    "lo": 0.09285349970692636,
+    "hi": 2.870493808048285
+   },
+   "band": {
+    "of": "All surgical arms",
+    "lo": 0.48597737443452493,
+    "hi": 0.7109857428784665,
+    "oe": 0.5905633757995566,
+    "meaning": "95% confidence interval of the surgical arms of the randomized trials together, the reference"
+   },
+   "observed_deaths_format": "a count is printed as an integer; a number that is the percentage reported by the trial multiplied by the number of patients is printed with one decimal, as in Supplementary Table S4",
+   "largest_upper_limit": 4.860183734010456,
+   "smallest_lower_limit_above_zero": 0.025701324123935162
+  },
+  "figure_3": {
+   "title": "The comparison of RAVR with TAVI set against the randomized trials",
+   "panel_a_mortality_1y": {
+    "observed": [
+     {
+      "label": "RAVR group",
+      "group": "RAVR",
+      "x": 2,
+      "n": 144,
+      "p": 0.013888888888888888,
+      "lo": 0.0038171346628682636,
+      "hi": 0.04922251255952857
+     },
+     {
+      "label": "TAVI group",
+      "group": "TAVI",
+      "x": 18,
+      "n": 144,
+      "p": 0.125,
+      "lo": 0.08055066143257408,
+      "hi": 0.18893706642470345
+     }
+    ],
+    "expected": [
+     {
+      "label": "RAVR group, expected from randomized SAVR arms",
+      "group": "RAVR",
+      "deaths": 8.872898020677017,
+      "p": 0.06161734736581262
+     },
+     {
+      "label": "TAVI group, expected from randomized TAVI arms",
+      "group": "TAVI",
+      "deaths": 8.08946741352365,
+      "p": 0.05617685703835868
+     }
+    ],
+    "randomized_by_stratum": [
+     {
+      "arm": "TAVI",
+      "risk": "low",
+      "n": 2251,
+      "p": 0.022801865837405597,
+      "trials": [
+       "PARTNER 3",
+       "Evolut Low Risk",
+       "NOTION-2",
+       "DEDICATE",
+       "NOTION"
+      ]
+     },
+     {
+      "arm": "TAVI",
+      "risk": "intermediate",
+      "n": 1875,
+      "p": 0.0964736,
+      "trials": [
+       "SURTAVI",
+       "PARTNER 2A"
+      ]
+     },
+     {
+      "arm": "TAVI",
+      "risk": "high",
+      "n": 738,
+      "p": 0.18834688346883469,
+      "trials": [
+       "CoreValve US High Risk",
+       "PARTNER 1A"
+      ]
+     },
+     {
+      "arm": "SAVR",
+      "risk": "low",
+      "n": 2162,
+      "p": 0.039478723404255324,
+      "trials": [
+       "PARTNER 3",
+       "Evolut Low Risk",
+       "NOTION-2",
+       "DEDICATE",
+       "NOTION"
+      ]
+     },
+     {
+      "arm": "SAVR",
+      "risk": "intermediate",
+      "n": 1817,
+      "p": 0.09803412217941661,
+      "trials": [
+       "SURTAVI",
+       "PARTNER 2A"
+      ]
+     },
+     {
+      "arm": "SAVR",
+      "risk": "high",
+      "n": 708,
+      "p": 0.22033898305084745,
+      "trials": [
+       "CoreValve US High Risk",
+       "PARTNER 1A"
+      ]
+     }
+    ],
+    "observed_rr_ravr_vs_tavi": {
+     "rr": 0.1111111111111111,
+     "lo": 0.026259025542858378,
+     "hi": 0.4701499296764008
+    }
+   },
+   "panel_b_tavi_group_observed_vs_expected": [
+    {
+     "label": "Cardiac death",
+     "observed": 4,
+     "expected": 5.31978006960881,
+     "oe": 0.7519107834648021,
+     "lo": 0.2048703817386323,
+     "hi": 1.9251902412117592
+    },
+    {
+     "label": "Non-cardiac death",
+     "observed": 14,
+     "expected": 2.7696873439148395,
+     "oe": 5.0547221623259375,
+     "lo": 2.76346364260815,
+     "hi": 8.480964890655839
+    },
+    {
+     "label": "Death from any cause",
+     "observed": 18,
+     "expected": 8.08946741352365,
+     "oe": 2.225115582999731,
+     "lo": 1.3187445149436277,
+     "hi": 3.516641926262061
+    }
+   ],
+   "panel_c_noncardiac_mortality_1y": [
+    {
+     "label": "TAVI group of the comparison",
+     "group": "TAVI group",
+     "x": 14,
+     "n": 144,
+     "p": 0.09722222222222222,
+     "lo": 0.058799052664080885,
+     "hi": 0.1565766550344765
+    },
+    {
+     "label": "PARTNER 3, TAVI arm",
+     "group": "TAVI arm of a randomized trial",
+     "risk": "low",
+     "x": 1,
+     "n": 496,
+     "p": 0.0020161290322580645,
+     "lo": 0.0003559849786538881,
+     "hi": 0.011330638284802946
+    },
+    {
+     "label": "PARTNER 2A, TAVI arm",
+     "group": "TAVI arm of a randomized trial",
+     "risk": "intermediate",
+     "x": 53,
+     "n": 1011,
+     "p": 0.05242334322453017,
+     "lo": 0.04030072261154259,
+     "hi": 0.0679343695459422
+    },
+    {
+     "label": "PARTNER 1A, TAVI arm",
+     "group": "TAVI arm of a randomized trial",
+     "risk": "high",
+     "x": 37,
+     "n": 348,
+     "p": 0.10632183908045977,
+     "lo": 0.07812560863443524,
+     "hi": 0.14311454618303263
+    }
+   ],
+   "cardiac_death_1y": {
+    "ravr_at_most": 2,
+    "ravr_at_least": 0,
+    "tavi": 4,
+    "n_ravr": 144,
+    "n_tavi": 144,
+    "rr_if_both_ravr_deaths_cardiac": {
+     "rr": 0.5,
+     "lo": 0.09303618548632103,
+     "hi": 2.687126505597729
+    },
+    "fisher_p_if_both_ravr_deaths_cardiac": 0.684198862233581,
+    "fisher_p_if_no_ravr_death_cardiac": 0.12239134421419402,
+    "noncardiac_tavi": 14,
+    "noncardiac_ravr_at_least": 0,
+    "noncardiac_ravr_at_most": 2
+   },
+   "for_the_legend_expectation_from_the_three_trials_reporting_cardiac_death": {
+    "trials": {
+     "low": "PARTNER 3",
+     "intermediate": "PARTNER 2A",
+     "high": "PARTNER 1A"
+    },
+    "cardiac": {
+     "observed": 4,
+     "expected": 5.099643630850412,
+     "oe": 0.7843685342642195,
+     "lo": 0.21371402641415158,
+     "hi": 2.008294974465856
+    },
+    "noncardiac": {
+     "observed": 14,
+     "expected": 3.533840697268863,
+     "oe": 3.961695276988556,
+     "lo": 2.165895673287127,
+     "hi": 6.647051504044759
+    },
+    "drawn": false
+   }
+  },
+  "figure_S1": {
+   "title": "Flow of the records and count of unique patients",
+   "counts_from_the_search": {
+    "identification": {
+     "PubMed": 232,
+     "Embase": 434,
+     "Cochrane CENTRAL": 14,
+     "Scopus": 591,
+     "Web of Science": 289,
+     "Google Scholar": 273,
+     "Europe PMC": 197,
+     "OpenAlex (5 queries)": 1122,
+     "Crossref (title rule)": 174,
+     "records_before_deduplication": 3326,
+     "duplicates_removed": 2049,
+     "other_sources": {
+      "PI collection (already retrieved by the search)": 1,
+      "reference lists and systematic reviews (not in search)": 3,
+      "forward citation tracking (not in search)": 2
+     }
+    },
+    "screening": {
+     "records_screened": 1277,
+     "excluded_on_title_abstract": 1164,
+     "sought_for_full_text": 113,
+     "systematic_reviews_kept_for_reference_checking": 4
+    },
+    "full_text": {
+     "reports_sought": 113,
+     "duplicate_publications_(preprint_of_included_record)": 4,
+     "not_retrieved": 58,
+     "assessed_on_full_text": 51,
+     "excluded_on_full_text": {
+      "not_AVR": 6,
+      "not_robotic": 11,
+      "no_original_patients": 3,
+      "other": 1
+     },
+     "eligibility_unclear": 4,
+     "included_publications": 26
+    },
+    "not_retrieved_classified_from_abstract": {
+     "likely_not_eligible": 8,
+     "likely_eligible_original_RAVR": 16,
+     "possibly_eligible": 40
+    },
+    "note": "the retrieval log has 113 rows: 109 reports sought plus 4 systematic reviews kept for reference checking (2 of them not retrieved); the 64 items classified from the abstract are the 58 reports not retrieved, 2 unretrieved systematic reviews and 4 candidates from reference checking and citation tracking"
+   },
+   "meeting_abstracts_added": 1,
+   "eligible_publications": 27,
+   "patients_summed_over_publications": 1049,
+   "unique_patients": [
+    367,
+    408
+   ],
+   "note": "v3, 23 Nov 2026: six databases added (Embase, CENTRAL, Scopus, Web of Science, Google Scholar; PubMed unchanged); 26 publications from databases (+Guy 2023, Ehtesham 2025) + 1 meeting abstract.",
+   "note_for_version_2": "the records found by other methods (reference lists, citation tracking, meeting abstracts) and the registrations of ClinicalTrials.gov are followed to their end in the project, from the files of the search; no count of that flow is in this file",
+   "requested_again": {
+    "title": "Reports without full text, requested again after the analyses",
+    "candidates_without_full_text": 64,
+    "candidates_composition": {
+     "not_retrieved": 58,
+     "systematic_reviews": 2,
+     "from_reference_lists_and_citations": 4
+    },
+    "resolved": 60,
+    "resolved_composition": {
+     "single_patient_reports": 17,
+     "single_patient_reports_already_included": 1,
+     "not_eligible_after_full_text": 28,
+     "excluded_on_title_and_abstract": 14,
+     "duplicate_of_an_included_report": 1
+    },
+    "still_without_full_text": 4,
+    "single_patient_report_already_included": "Darehzereshki 2025",
+    "duplicate_report": "Ehtesham 2025",
+    "table_single_patient_reports": "Supplementary Table S13",
+    "table_not_eligible": "Supplementary Table S14",
+    "table_still_without_full_text": "Supplementary Table S15",
+    "table_excluded_on_title_and_abstract": "Supplementary Table S16",
+    "final_count": {
+     "publications": 43,
+     "publications_of_the_first_selection": 27,
+     "further_single_patient_reports": 16,
+     "patients_reported": 1066,
+     "patients_of_the_first_selection": 1049,
+     "patients_added": 17,
+     "unique_patients": [
+      367,
+      425
+     ],
+     "unique_patients_upper_first_selection": 408
+    },
+    "note": "final version, 24 Nov 2026: numbers as given by the PI in the instruction of that date; not derived from files of the project"
+   }
+  },
+  "figure_S2": {
+   "title": "Re-exploration for bleeding by centre",
+   "source": "faseE_risultati.json and centres_long.csv of Phase E",
+   "rows": [
+    {
+     "label": "Morgantown",
+     "kind": "centre",
+     "report": "Jagadeesan 2025",
+     "x": 8,
+     "n": 144,
+     "p": 0.05555555555555555,
+     "lo": 0.028416607888748453,
+     "hi": 0.10579106957172865,
+     "interval": "Wilson 95% CI",
+     "age": {
+      "statistic": "mean (standard deviation)",
+      "centre": 69.0,
+      "sd": 6.7,
+      "text": "Mean 69 (SD 6.7)"
+     },
+     "concomitant": {
+      "x": 33,
+      "n": 174,
+      "reported_for_all_patients_of_the_report": true,
+      "text": "33 of 174 (19.0%)*"
+     }
+    },
+    {
+     "label": "Barcelona",
+     "kind": "centre",
+     "report": "Sandoval 2025",
+     "x": 3,
+     "n": 25,
+     "p": 0.12,
+     "lo": 0.04166817150440358,
+     "hi": 0.2995579392092732,
+     "interval": "Wilson 95% CI",
+     "age": {
+      "statistic": "median (interquartile range)",
+      "centre": 66.0,
+      "q1": 58.5,
+      "q3": 71.8,
+      "text": "Median 66 (58.5-71.8)"
+     },
+     "concomitant": {
+      "x": 1,
+      "n": 25,
+      "reported_for_all_patients_of_the_report": false,
+      "text": "1 of 25 (4%)"
+     }
+    },
+    {
+     "label": "Riyadh",
+     "kind": "centre",
+     "report": "Khaliel 2025",
+     "x": 6,
+     "n": 15,
+     "p": 0.4,
+     "lo": 0.1982449614134158,
+     "hi": 0.6425316987937539,
+     "interval": "Wilson 95% CI",
+     "age": {
+      "statistic": "mean (standard deviation)",
+      "centre": 38.6,
+      "sd": 14.4,
+      "text": "Mean 38.6 (SD 14.4)"
+     },
+     "concomitant": {
+      "x": 5,
+      "n": 15,
+      "reported_for_all_patients_of_the_report": false,
+      "text": "5 of 15 (33%)"
+     }
+    },
+    {
+     "label": "International consortium, ten centres (reference total)",
+     "kind": "reference total",
+     "report": "Wei 2025",
+     "x": 25,
+     "n": 300,
+     "p": 0.08333333333333333,
+     "lo": 0.057080874056394275,
+     "hi": 0.12012160196406074,
+     "interval": "Wilson 95% CI",
+     "age": {
+      "statistic": "median (interquartile range)",
+      "centre": 67.0,
+      "q1": 59.0,
+      "q3": 72.0,
+      "text": "Median 67 (59-72)"
+     },
+     "concomitant": {
+      "x": 51,
+      "n": 300,
+      "reported_for_all_patients_of_the_report": false,
+      "text": "51 of 300 (17.0%)"
+     }
+    }
+   ],
+   "footnote": "*All 174 patients of the report",
+   "homogeneity_three_centres_exact_p": 0.0004489443672682923,
+   "age_statistics": "mean (standard deviation, SD) or median (interquartile range)",
+   "not_drawn": "the random-effects model is reported in the Supplementary Results and in Supplementary Table S8 (interval recomputed in addendum 1.2a) and is not drawn"
+  },
+  "figure_S3": {
+   "title": "Patients required to detect a reduction in operative mortality",
+   "mortality_expected_with_conventional_surgery": 0.010039577388592463,
+   "one_sided_alpha": 0.025,
+   "power": 0.8,
+   "curve": [
+    {
+     "relative_reduction": 0.2,
+     "patients_required": 18788
+    },
+    {
+     "relative_reduction": 0.25,
+     "patients_required": 11834
+    },
+    {
+     "relative_reduction": 0.3,
+     "patients_required": 8173
+    },
+    {
+     "relative_reduction": 0.35,
+     "patients_required": 5907
+    },
+    {
+     "relative_reduction": 0.4,
+     "patients_required": 4401
+    },
+    {
+     "relative_reduction": 0.45,
+     "patients_required": 3452
+    },
+    {
+     "relative_reduction": 0.5,
+     "patients_required": 2722
+    },
+    {
+     "relative_reduction": 0.55,
+     "patients_required": 2224
+    },
+    {
+     "relative_reduction": 0.6,
+     "patients_required": 1840
+    },
+    {
+     "relative_reduction": 0.65,
+     "patients_required": 1443
+    },
+    {
+     "relative_reduction": 0.7,
+     "patients_required": 1306
+    }
+   ],
+   "published_unique_patients": [
+    367,
+    425
+   ],
+   "power_for_halving": {
+    "published_low": 0.0,
+    "published_high": 0.1289831133732014,
+    "world_total_stated": 0.08127682591573046
+   },
+   "world_total_stated": 500,
+   "label_world_total": "Procedures stated to have been performed worldwide (over 500)",
+   "label_published": "Unique patients published (367 to 425)",
+   "note_on_the_shape_of_the_curve": "the test is exact and the critical number of deaths is an integer (7 at a reduction of 65%, 6 at 70%), so the numbers required do not fall on a smooth curve: the values are correct and are drawn as they are",
+   "note_on_the_curve_values": "exact values of the supplement table, supplied by the PI on 24 Nov 2026; they replace the values rounded to the nearest 10; not recomputed in the project"
+  }
+ }
+}

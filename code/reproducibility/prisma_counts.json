@@ -1,0 +1,41 @@
+{
+ "identification": {
+  "PubMed": 232,
+  "Europe PMC": 197,
+  "OpenAlex (5 queries, records returned)": 1122,
+  "Crossref (kept by title rule)": 174,
+  "records_before_deduplication": 1725,
+  "duplicates_removed": 1078,
+  "other_sources": {
+   "PI collection (already retrieved by the search)": 1,
+   "reference lists and systematic reviews (not in search)": 3,
+   "forward citation tracking (not in search)": 2
+  }
+ },
+ "screening": {
+  "records_screened": 647,
+  "excluded_on_title_abstract": 538,
+  "sought_for_full_text": 109,
+  "systematic_reviews_kept_for_reference_checking": 4
+ },
+ "full_text": {
+  "reports_sought": 109,
+  "duplicate_publications_(preprint_of_included_record)": 2,
+  "not_retrieved": 58,
+  "assessed_on_full_text": 49,
+  "excluded_on_full_text": {
+   "not_AVR": 6,
+   "not_robotic": 11,
+   "no_original_patients": 3,
+   "other": 1
+  },
+  "eligibility_unclear": 4,
+  "included_publications": 24
+ },
+ "not_retrieved_classified_from_abstract": {
+  "likely_not_eligible": 8,
+  "likely_eligible_original_RAVR": 16,
+  "possibly_eligible": 40
+ },
+ "note": "the retrieval log has 113 rows: 109 reports sought plus 4 systematic reviews kept for reference checking (2 of them not retrieved); the 64 items classified from the abstract are the 58 reports not retrieved, 2 unretrieved systematic reviews and 4 candidates from reference checking and citation tracking"
+}

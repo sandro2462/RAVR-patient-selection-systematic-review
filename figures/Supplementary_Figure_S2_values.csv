@@ -1,0 +1,6 @@
+label,kind,report,events,n,proportion,lo,hi,interval,age,age_statistic,concomitant_procedures,concomitant_events,concomitant_n
+Morgantown,centre,Jagadeesan 2025,8,144,0.05555555555555555,0.028416607888748453,0.10579106957172865,Wilson 95% CI,Mean 69 (SD 6.7),mean (standard deviation),33 of 174 (19.0%)*,33,174
+Barcelona,centre,Sandoval 2025,3,25,0.12,0.04166817150440358,0.2995579392092732,Wilson 95% CI,Median 66 (58.5-71.8),median (interquartile range),1 of 25 (4%),1,25
+Riyadh,centre,Khaliel 2025,6,15,0.4,0.1982449614134158,0.6425316987937539,Wilson 95% CI,Mean 38.6 (SD 14.4),mean (standard deviation),5 of 15 (33%),5,15
+"International consortium, ten centres (reference total)",reference total,Wei 2025,25,300,0.08333333333333333,0.057080874056394275,0.12012160196406074,Wilson 95% CI,Median 67 (59-72),median (interquartile range),51 of 300 (17.0%),51,300
+Homogeneity among the centres (Fisher-Freeman-Halton exact test),P value,,,,0.0004489443672682923,,,,,,,,
